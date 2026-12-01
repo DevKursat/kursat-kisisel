@@ -11,6 +11,48 @@ const BLOG_INDEX_PATH = path.join(ROOT_DIR, "src", "data", "blogIndex.ts");
 const BLOG_POSTS_PATH = path.join(ROOT_DIR, "src", "data", "blogPosts.ts");
 const REQUIRED_TRANSLATIONS = ["en", "de", "es"];
 const ALLOWED_CATEGORIES = new Set(["mimari", "donanim", "llm", "guvenlik"]);
+const ANTI_SLOP_ENFORCE_FROM = "2026-12-01";
+
+function collectAntiSlopFindings(post) {
+  const findings = [];
+  const emojiRe = /[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/u;
+  const numericBacktickRe = /`\d[\d.,%+x-]*`/;
+  const trCircumflexRe = /\b(yapay zekâ|resmî|haricî|malî|ticarî)\b/i;
+  const clicheRe = /\b(delve|tapestry|game-changer|casino with an api key|her şeyi özetliyor|tablo çok daha net|oyun değiştirici)\b/i;
+
+  const inspectStrings = (lang, title, excerpt, paragraphs) => {
+    const checkText = (label, text, isParagraph = false) => {
+      const s = String(text || "");
+      if (/[—–]/.test(s)) findings.push(`[${lang}] ${label}: em/en-dash (—/–) forbidden`);
+      if (numericBacktickRe.test(s)) findings.push(`[${lang}] ${label}: plain numeric backtick forbidden`);
+      if (trCircumflexRe.test(s)) findings.push(`[${lang}] ${label}: archaic circumflex (yapay zekâ/resmî/haricî) forbidden`);
+      if (emojiRe.test(s)) findings.push(`[${lang}] ${label}: AI emoji forbidden`);
+      if (/:\)\s*$/.test(s)) findings.push(`[${lang}] ${label}: trailing ':)' forbidden`);
+      if (clicheRe.test(s)) findings.push(`[${lang}] ${label}: AI slop cliche detected`);
+      if (isParagraph && /^imagine\s+/i.test(s.trim())) {
+        findings.push(`[${lang}] ${label}: 'Imagine ...' opener forbidden`);
+      }
+      if (isParagraph && (s.match(/\*\*[^*]+\*\*/g) || []).length > 3) {
+        findings.push(`[${lang}] ${label}: excessive **bold** density (>3 in one paragraph)`);
+      }
+    };
+
+    checkText("title", title, false);
+    checkText("excerpt", excerpt, false);
+    if (Array.isArray(paragraphs)) {
+      paragraphs.forEach((p, idx) => checkText(`p${idx + 1}`, p, true));
+    }
+  };
+
+  inspectStrings("tr", post.title, post.excerpt, post.content);
+  const trMap = post.translations || {};
+  for (const lang of REQUIRED_TRANSLATIONS) {
+    if (trMap[lang]) {
+      inspectStrings(lang, trMap[lang].title, trMap[lang].excerpt, trMap[lang].content);
+    }
+  }
+  return findings;
+}
 
 function loadTsModule(filePath, customRequire) {
   const source = fs.readFileSync(filePath, "utf8");
@@ -52,6 +94,7 @@ function main() {
   }
 
   const errors = [];
+  let legacySlopCount = 0;
   const seenSlugs = new Set();
 
   for (const post of posts) {
@@ -110,6 +153,17 @@ function main() {
         errors.push(`[${slug}][${lang}] Expected at least 2 translated paragraphs`);
       }
     }
+
+    const slopFindings = collectAntiSlopFindings(post);
+    if (slopFindings.length > 0) {
+      if (String(post.isoDate || "") >= ANTI_SLOP_ENFORCE_FROM) {
+        for (const f of slopFindings) {
+          errors.push(`[${slug}] Anti-slop violation ${f}`);
+        }
+      } else {
+        legacySlopCount += slopFindings.length;
+      }
+    }
   }
 
   if (errors.length > 0) {
@@ -120,6 +174,11 @@ function main() {
     process.exit(1);
   }
 
+  if (legacySlopCount > 0) {
+    console.log(
+      `INFO: ${legacySlopCount} legacy anti-slop items on pre-${ANTI_SLOP_ENFORCE_FROM} posts (enforced strictly from ${ANTI_SLOP_ENFORCE_FROM} onward).`
+    );
+  }
   console.log(
     `OK: Verified ${posts.length} blog posts x ${REQUIRED_TRANSLATIONS.length + 1} languages & local image assets.`
   );
