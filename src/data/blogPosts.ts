@@ -6,6 +6,7 @@ import {
   type BlogPostSummaryTranslation,
 } from "./blogIndex";
 
+import post00_nano_banana_3 from "./posts/google-nano-banana-3-katmanli-gorsel";
 import post00_char_ai from "./posts/character-ai-iflas-satisi-32m-dolar";
 import post00_zero_energy from "./posts/gpt-6-2-astra-168-dolar-kurumsal-ag-zero-energy";
 import post00_anthropic_pqc from "./posts/anthropic-kriptografi-freni-cloudflare";
@@ -39,6 +40,7 @@ import post13 from "./posts/10-kasim-teknolojik-egemenlik-ve-ataturk";
 export * from "./blogIndex";
 
 export const BLOG_POSTS: BlogPostItem[] = [
+  post00_nano_banana_3,
   post00_char_ai,
   post00_zero_energy,
   post00_anthropic_pqc,
