@@ -26,7 +26,7 @@ export async function GET() {
     "",
     "## Flagship Products",
     "- **İtibar** (https://itibar.app): AI-powered reputation intelligence, brand visibility monitoring across LLMs, and sentiment tracking platform.",
-    "- **Unutma.** (https://unutma.itibar.app): AI-assisted civic memory, temporal tracking, and accountability archive platform.",
+    "- **KAMFIRE Games** (https://kamfire.itibar.app): Independent mobile and web puzzle game studio building instant-play casual games (WordTerra, PixPop, CatFit 3D) for browser, Android, and iOS.",
     "",
     `## Supported Blog Languages (${BLOG_LANGUAGES.length} Languages)`,
     ...BLOG_LANGUAGES.map(

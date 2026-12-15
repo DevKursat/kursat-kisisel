@@ -56,13 +56,13 @@ const KISISEL_LINKS: LinkBanner[] = [
     badge: "AI PRODUCT",
   },
   {
-    id: "unutma",
-    title: "Unutma.",
-    handle: "unutma.itibar.app • Otonom Hafıza & Asistan",
-    url: "https://unutma.itibar.app",
-    image: "/projects/unutma.jpg",
-    icon: <span className="font-black text-sm font-archivo">U</span>,
-    badge: "APP",
+    id: "kamfire",
+    title: "KAMFIRE",
+    handle: "kamfire.itibar.app • Bağımsız Mobil & Web Oyun Stüdyosu",
+    url: "https://kamfire.itibar.app",
+    image: "/projects/kamfire.jpg",
+    icon: <Flame className="w-4 h-4 text-orange-400" />,
+    badge: "GAME STUDIO",
   },
   {
     id: "spotify",
@@ -188,7 +188,7 @@ const YAZILAR_LINKS: LinkBanner[] = [
   {
     id: "indiehackers",
     title: "Indie Hackers",
-    handle: "indiehackers.com/kursatyz • İtibar & Unutma. Gelir Günlükleri",
+    handle: "indiehackers.com/kursatyz • İtibar & KAMFIRE Gelir Günlükleri",
     url: "https://www.indiehackers.com/kursatyz",
     watermark: <IndieHackersIcon className="w-full h-full fill-current" />,
     icon: <IndieHackersIcon className="w-4 h-4 fill-current text-sky-400" />,
@@ -532,7 +532,7 @@ export default function LinksPage() {
                   rel="noopener noreferrer"
                   className="group relative block w-full aspect-[22/8] sm:aspect-[24/7] rounded-xl overflow-hidden border border-white/10 hover:border-white/30 transition-all duration-300 shadow-xl active:scale-[0.99] bg-zinc-950/70"
                 >
-                  {/* ARKA PLAN: İtibar/Unutma/YouTube İçin Görsel, Diğerleri İçin Sağ Altta Netleşen Dev Watermark Logo */}
+                  {/* ARKA PLAN: İtibar/KAMFIRE/YouTube İçin Görsel, Diğerleri İçin Sağ Altta Netleşen Dev Watermark Logo */}
                   {item.image ? (
                     <>
                       <Image

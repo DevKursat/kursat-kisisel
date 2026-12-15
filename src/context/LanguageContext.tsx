@@ -30,7 +30,7 @@ const translations: Record<Language, Record<string, string>> = {
     "ticker.line1": "OTONOM AI MİMARİSİ ✦ SIFIR GECİKME & YÜKSEK ETKİ ✦ FİKİRDEN CANLI ÜRÜNE ✦ BİLİŞSEL AJAN SİSTEMLERİ",
     "ticker.line2": "DERİN MÜHENDİSLİK ✦ SEZGİSEL KULLANICI DENEYİMİ ✦ AKILLI İŞ AKIŞLARI ✦ ÖLÇEKLENEBİLİR GELECEK",
 
-    // Work / Projects (İtibar & Unutma.)
+    // Work / Projects (İtibar & KAMFIRE)
     "work.tag": "// ÜZERİNDE ÇALIŞTIKLARIM",
     "work.titleMain": "Sözde kalmayan,",
     "work.titleAccent": "çalışan",
@@ -51,20 +51,20 @@ const translations: Record<Language, Record<string, string>> = {
     "work.proj1.liveUrl": "https://itibar.app",
     "work.proj1.liveBtn": "itibar.app'i Keşfet",
 
-    // Proje 2: Unutma. (https://unutma.itibar.app)
-    "work.proj2.title": "Unutma.",
-    "work.proj2.tagline": "Mesafe tanımaz, unutulmaz.",
-    "work.proj2.category": "02 — Sivil Teknoloji & Regülasyon",
+    // Proje 2: KAMFIRE (https://kamfire.itibar.app)
+    "work.proj2.title": "KAMFIRE",
+    "work.proj2.tagline": "Sıfır sürtünme, anında oyun.",
+    "work.proj2.category": "02 / Bağımsız Oyun Stüdyosu",
     "work.proj2.desc":
-      "Cezaevlerindeki tutuklu ve hükümlülere fildişi kâğıt, gerçek mum mühür ve PTT Taahhütlü mektup gönderimini sağlayan; infaz mevzuatına uyumlu yapay zekâ asistanlı sivil teknoloji platformu.",
-    "work.proj2.m1Label": "Teslimat",
-    "work.proj2.m1Val": "%100 Fiziksel Posta",
-    "work.proj2.m2Label": "Asistan",
-    "work.proj2.m2Val": "Mevzuata Uyumlu AI",
-    "work.proj2.m3Label": "Kapsam",
-    "work.proj2.m3Val": "81 İl & Cezaevleri",
-    "work.proj2.liveUrl": "https://unutma.itibar.app",
-    "work.proj2.liveBtn": "unutma.app'e Git",
+      "Tarayıcı, Android ve iOS için indirme veya üyelik gerektirmeden anında oynanabilen bulmaca ve gündelik oyunlar üreten bağımsız oyun stüdyosu. WordTerra, PixPop ve CatFit 3D.",
+    "work.proj2.m1Label": "Oyunlar",
+    "work.proj2.m1Val": "3 Canlı Yapım",
+    "work.proj2.m2Label": "Platform",
+    "work.proj2.m2Val": "Web & Mobil",
+    "work.proj2.m3Label": "İçerik",
+    "work.proj2.m3Val": "2.200+ Bölüm",
+    "work.proj2.liveUrl": "https://kamfire.itibar.app",
+    "work.proj2.liveBtn": "kamfire.itibar.app'e Git",
 
     "work.source": "Kaynak Kod",
     "work.archive.title": "100+ Açık Kaynak Repo ve Deney",
@@ -136,7 +136,7 @@ const translations: Record<Language, Record<string, string>> = {
     "ticker.line1": "AUTONOMOUS AI ARCHITECTURE ✦ ZERO LATENCY & HIGH IMPACT ✦ VISION TO PRODUCTION ✦ COGNITIVE AGENT SYSTEMS",
     "ticker.line2": "DEEP ENGINEERING ✦ INTUITIVE USER EXPERIENCE ✦ AUTONOMOUS WORKFLOWS ✦ SCALE AT INFINITY",
 
-    // Work / Projects (İtibar & Unutma.)
+    // Work / Projects (İtibar & KAMFIRE)
     "work.tag": "// RECENT CRAFTS",
     "work.titleMain": "Built with purpose,",
     "work.titleAccent": "engineered",
@@ -157,20 +157,20 @@ const translations: Record<Language, Record<string, string>> = {
     "work.proj1.liveUrl": "https://itibar.app",
     "work.proj1.liveBtn": "Explore itibar.app",
 
-    // Project 2: Unutma. (https://unutma.itibar.app)
-    "work.proj2.title": "Unutma.",
-    "work.proj2.tagline": "Bridging distance with timeless ink.",
-    "work.proj2.category": "02 — Civic Tech & Regulatory Platform",
+    // Project 2: KAMFIRE (https://kamfire.itibar.app)
+    "work.proj2.title": "KAMFIRE",
+    "work.proj2.tagline": "Zero friction, instant play.",
+    "work.proj2.category": "02 / Independent Game Studio",
     "work.proj2.desc":
-      "Civic tech and postal communication platform enabling users to send wax-sealed certified letters on ivory paper to inmates, compliant with prison regulations and assisted by AI.",
-    "work.proj2.m1Label": "Delivery",
-    "work.proj2.m1Val": "100% Physical Mail",
-    "work.proj2.m2Label": "Assistant",
-    "work.proj2.m2Val": "Compliant AI",
-    "work.proj2.m3Label": "Coverage",
-    "work.proj2.m3Val": "81 Cities & Prisons",
-    "work.proj2.liveUrl": "https://unutma.itibar.app",
-    "work.proj2.liveBtn": "Open unutma.app",
+      "Independent mobile and web game studio building instant-play, zero-friction puzzle and casual games for browser, Android, and iOS. Featuring WordTerra, PixPop, and CatFit 3D.",
+    "work.proj2.m1Label": "Titles",
+    "work.proj2.m1Val": "3 Live Games",
+    "work.proj2.m2Label": "Platforms",
+    "work.proj2.m2Val": "Web & Mobile",
+    "work.proj2.m3Label": "Content",
+    "work.proj2.m3Val": "2,200+ Levels",
+    "work.proj2.liveUrl": "https://kamfire.itibar.app",
+    "work.proj2.liveBtn": "Open kamfire.itibar.app",
 
     "work.source": "Source",
     "work.archive.title": "100+ Open Repositories & Experiments",

@@ -51,15 +51,15 @@ export default function ProjectsSection() {
             ],
     },
     {
-      id: "unutma",
+      id: "kamfire",
       title: t("work.proj2.title"),
       tagline: t("work.proj2.tagline"),
       category: t("work.proj2.category"),
       desc: t("work.proj2.desc"),
-      image: "/projects/unutma.jpg",
-      detailImage: "/projects/unutma-detail.jpg",
-      liveUrl: "https://unutma.itibar.app",
-      liveDisplay: "unutma.app",
+      image: "/projects/kamfire.jpg",
+      detailImage: "/projects/kamfire.jpg",
+      liveUrl: "https://kamfire.itibar.app",
+      liveDisplay: "kamfire.itibar.app",
       liveBtn: t("work.proj2.liveBtn"),
       metrics: [
         { label: t("work.proj2.m1Label"), val: t("work.proj2.m1Val") },
@@ -69,14 +69,14 @@ export default function ProjectsSection() {
       details:
         lang === "tr"
           ? [
-              "Fildişi kâğıt, gerçek mum mühür ve PTT Taahhütlü barkod ile fiziksel mektup gönderim boru hattı.",
-              "Cezaevi disiplin ve infaz mevzuatına tam uyumlu yapay zekâ mektup asistanı.",
-              "81 ildeki tüm T-Tipi, F-Tipi ve Kapalı Ceza İnfaz Kurumları için otomatik cezaevi ve koğuş adresleme dizini.",
+              "WordTerra: 4 ülke, 10 simge yapı kartı ve Altın Yıldız joker serisiyle çift dilli (TR/EN) kelime bulmaca oyunu.",
+              "PixPop: 120+ Full-HD piksel tablo, cihaz içi fotoğraf dönüştürücü ve akıllı odaklanma sunan 8 dilli piksel boyama stüdyosu.",
+              "CatFit 3D: 2.000+ çözücü onaylı bölüm, günlük meydan okuma ve canlı seviye editörüyle Web ve Google Play'de 3D voxel kedi bulmacası.",
             ]
           : [
-              "Physical dispatch pipeline delivering wax-sealed letters on ivory paper via certified national postal tracking.",
-              "Regulatory AI assistant ensuring full compliance with prison censorship and correctional communication guidelines.",
-              "Intelligent facility directory resolving ward and block codes across all 81 provinces.",
+              "WordTerra: Bilingual (EN/TR) world-travel word puzzle with 4 countries, 10 landmark cards, and Golden Wildcard streaks.",
+              "PixPop: Color-by-number pixel art studio in 8 languages with 120+ Full-HD artworks and an on-device photo-to-pixel converter.",
+              "CatFit 3D: 3D voxel sliding-cat logic puzzle on Web and Google Play featuring 2,000+ solver-verified levels and a live Room Studio editor.",
             ],
     },
   ];
@@ -103,7 +103,7 @@ export default function ProjectsSection() {
           </h2>
         </div>
 
-        {/* 2 Flagship Projects Side-by-Side: İtibar & Unutma. */}
+        {/* 2 Flagship Projects Side-by-Side: İtibar & KAMFIRE */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
           {projects.map((proj) => (
             <MorphingDialog
