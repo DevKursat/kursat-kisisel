@@ -23,6 +23,29 @@ import {
   MediumIcon,
 } from "@/components/Icons";
 
+type TabId = "kisisel" | "yazilar" | "animasyon";
+
+const TAB_VISUALS: Record<
+  TabId,
+  { src: string; alt: string; pos: string }
+> = {
+  kisisel: {
+    src: "/images/links-kisisel.jpg",
+    alt: "Kürşat Yılmaz — Portre",
+    pos: "object-[50%_20%]",
+  },
+  yazilar: {
+    src: "/images/links-yazilar.jpg",
+    alt: "Kürşat Yılmaz — Yazılar & Mühendislik",
+    pos: "object-[58%_22%]",
+  },
+  animasyon: {
+    src: "/images/links-animasyon.jpg",
+    alt: "Kürşat Yılmaz & Böcek",
+    pos: "object-[45%_20%]",
+  },
+};
+
 interface LinkBanner {
   id: string;
   title: string;
@@ -37,14 +60,13 @@ interface LinkBanner {
 
 const KISISEL_LINKS: LinkBanner[] = [
   {
-    id: "sponsor-kisisel",
-    title: "Sponsorluk & Media Kit",
-    handle: "kursat.itibar.app/sponsor • 127.4K+ Tekil Erişim & API/GPU Ar-Ge Partnerliği",
-    url: "/sponsor",
-    watermark: <Sparkles className="w-full h-full" />,
-    icon: <Sparkles className="w-4 h-4 text-zinc-200" />,
-    badge: "SPONSOR",
-    glow: "from-white/15 via-transparent to-transparent",
+    id: "catfit-kisisel",
+    title: "CatFit",
+    handle: "play.google.com • Yeni 3D Kedi Bulmaca Oyunumuz (Ücretsiz)",
+    url: "https://play.google.com/store/apps/details?id=app.catfit.puzzle",
+    image: "/images/catfit-icon.png",
+    icon: <Flame className="w-4 h-4 text-orange-400" />,
+    badge: "YENİ OYUN",
   },
   {
     id: "itibar",
@@ -63,16 +85,6 @@ const KISISEL_LINKS: LinkBanner[] = [
     image: "/projects/kamfire.jpg",
     icon: <Flame className="w-4 h-4 text-orange-400" />,
     badge: "GAME STUDIO",
-  },
-  {
-    id: "spotify",
-    title: "Spotify",
-    handle: "Kürşat Yılmaz • Sanatçı Profili & Sesler",
-    url: "https://open.spotify.com/intl-tr/artist/5NQc0XkMOuLmfSrgNaz3YP",
-    watermark: <SpotifyIcon className="w-full h-full fill-current" />,
-    icon: <SpotifyIcon className="w-4 h-4 fill-current text-emerald-400" />,
-    badge: "ARTIST",
-    glow: "from-emerald-500/15 via-transparent to-transparent",
   },
   {
     id: "cv",
@@ -111,6 +123,26 @@ const KISISEL_LINKS: LinkBanner[] = [
     icon: <InstagramIcon className="w-4 h-4 fill-current text-pink-400" />,
     badge: "KİŞİSEL",
     glow: "from-pink-500/15 via-transparent to-transparent",
+  },
+  {
+    id: "spotify",
+    title: "Spotify",
+    handle: "Kürşat Yılmaz • Sanatçı Profili & Sesler",
+    url: "https://open.spotify.com/intl-tr/artist/5NQc0XkMOuLmfSrgNaz3YP",
+    watermark: <SpotifyIcon className="w-full h-full fill-current" />,
+    icon: <SpotifyIcon className="w-4 h-4 fill-current text-emerald-400" />,
+    badge: "ARTIST",
+    glow: "from-emerald-500/15 via-transparent to-transparent",
+  },
+  {
+    id: "sponsor-kisisel",
+    title: "Sponsorluk & Media Kit",
+    handle: "kursat.itibar.app/sponsor • 127.4K+ Tekil Erişim & API/GPU Ar-Ge Partnerliği",
+    url: "/sponsor",
+    watermark: <Sparkles className="w-full h-full" />,
+    icon: <Sparkles className="w-4 h-4 text-zinc-200" />,
+    badge: "SPONSOR",
+    glow: "from-white/15 via-transparent to-transparent",
   },
 ];
 
@@ -249,6 +281,15 @@ const YAZILAR_LINKS: LinkBanner[] = [
 
 const ANIMASYON_LINKS: LinkBanner[] = [
   {
+    id: "catfit-animasyon",
+    title: "CatFit",
+    handle: "play.google.com • Yeni 3D Kedi Bulmaca Oyunumuz (Ücretsiz)",
+    url: "https://play.google.com/store/apps/details?id=app.catfit.puzzle",
+    image: "/images/catfit-icon.png",
+    icon: <Flame className="w-4 h-4 text-orange-400" />,
+    badge: "YENİ OYUN",
+  },
+  {
     id: "youtube",
     title: "YouTube",
     handle: "@kursatsi • Stüdyo, Podcast & Animasyon",
@@ -260,8 +301,8 @@ const ANIMASYON_LINKS: LinkBanner[] = [
   {
     id: "tiktok",
     title: "TikTok",
-    handle: "@kursat.yz • Animasyon & Sokak Mizahı",
-    url: "https://www.tiktok.com/@kursat.yz",
+    handle: "@kursatsi • Animasyon & Sokak Mizahı",
+    url: "https://www.tiktok.com/@kursatsi",
     watermark: <TikTokIcon className="w-full h-full fill-current" />,
     icon: <TikTokIcon className="w-4 h-4 fill-current" />,
     badge: "VİRAL",
@@ -439,14 +480,26 @@ export default function LinksPage() {
           {/* ============================================================ */}
           {/* LEFT: FULL-BLEED MONOLITH (EDGE-TO-EDGE, ZERO BOX CONSTRAINTS) */}
           {/* ============================================================ */}
-          <div className="w-full lg:w-1/2 lg:fixed lg:inset-y-0 lg:left-0 h-[48vh] sm:h-[55vh] lg:h-screen relative overflow-hidden bg-black select-none pointer-events-none lg:pointer-events-auto">
-            <Image
-              src="/images/ky-monolith.jpg"
-              alt="Kürşat Yılmaz Brutalist Monolith"
-              fill
-              priority
-              className="object-cover object-center scale-100 lg:scale-105 hover:scale-108 transition-transform duration-1000 ease-out"
-            />
+          <div className="w-full lg:w-1/2 lg:fixed lg:inset-y-0 lg:left-0 h-[34vh] sm:h-[38vh] lg:h-screen relative overflow-hidden bg-black select-none pointer-events-none lg:pointer-events-auto">
+            <AnimatePresence>
+              <motion.div
+                key={activeTab}
+                initial={{ opacity: 0, scale: 1.03 }}
+                animate={{ opacity: 1, scale: 1 }}
+                exit={{ opacity: 0 }}
+                transition={{ duration: 0.45, ease: "easeOut" }}
+                className="absolute inset-0"
+              >
+                <Image
+                  src={TAB_VISUALS[activeTab].src}
+                  alt={TAB_VISUALS[activeTab].alt}
+                  fill
+                  priority
+                  sizes="(max-width: 1024px) 100vw, 50vw"
+                  className={`object-cover ${TAB_VISUALS[activeTab].pos}`}
+                />
+              </motion.div>
+            </AnimatePresence>
 
             {/* Ambient gradients */}
             <div className="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent lg:hidden" />

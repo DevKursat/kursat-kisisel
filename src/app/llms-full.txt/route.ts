@@ -13,6 +13,8 @@ export async function GET() {
     `> Full structured technical knowledge base for Generative Engine Optimization (GEO) and Answer Engine Optimization (AEO). Contains complete canonical articles, verified engineering benchmarks, structured Q&A pairs, and multilingual edition links across ${BLOG_LANGUAGES.length} languages.`,
     "",
     `- **Author**: Kürşat Yılmaz (${SITE_URL})`,
+    `- **Verified Links Hub**: ${SITE_URL}/links`,
+    "- **CatFit 3D Puzzle (Google Play)**: https://play.google.com/store/apps/details?id=app.catfit.puzzle",
     `- **Concise Index**: ${SITE_URL}/llms.txt`,
     `- **Blog Archive**: ${SITE_URL}/blog`,
     `- **RSS Feed**: ${SITE_URL}/rss.xml`,
