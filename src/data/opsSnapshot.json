@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-11-27T09:15:06.917Z",
+  "syncedAt": "2026-12-28T00:39:53.785Z",
   "authorityMetrics": {
     "peakLinkedInImpressions": 127466,
     "top3FlagshipAvgImpressions": 67822,
-    "verifiedB2BImpressions": 248419,
+    "verifiedB2BImpressions": 271655,
     "shortFormEcosystemViews": 109200,
-    "cumulativeEcosystemReach": 357619
+    "cumulativeEcosystemReach": 380855
   },
   "performanceLog": [
     {
@@ -45,7 +45,7 @@
       "platform": "all",
       "vse": 96,
       "publishTime": "17:05",
-      "impressions": 10502,
+      "impressions": 11306,
       "comments": 4,
       "notes": "Saturday flagship; 4-Block Psychological Hook + 8h Reversal + CI/LGTM Analogy; Image #1 (Quanta Oberwolfach Turkish Jersey); blog (4 langs) + LinkedIn + X + DEV.to"
     },
@@ -56,9 +56,26 @@
       "platform": "all",
       "vse": 92,
       "publishTime": "14:30",
-      "impressions": 7269,
+      "impressions": 7424,
       "comments": 0,
-      "notes": "Sunday 14:30 TSI flagship; Image #1 (iOS Block Siri AI screenshot); blog (4 langs) live, LinkedIn/X/DEV.to queued"
+      "notes": "Sunday 14:30 TSI flagship; Image #1 (iOS Block Siri AI screenshot); blog (4 langs) live, LinkedIn/X/DEV.to queued",
+      "channels": {
+        "publishedChannels": [
+          "blog",
+          "linkedin",
+          "x",
+          "devto"
+        ],
+        "linkedin": {
+          "impressions": 7424,
+          "comments": 0
+        },
+        "devto": {
+          "views": null,
+          "reactions": 0,
+          "comments": 0
+        }
+      }
     },
     {
       "date": "2026-11-17",
@@ -78,9 +95,54 @@
       "platform": "all",
       "vse": 98,
       "publishTime": "18:45",
-      "impressions": 5714,
+      "impressions": 6453,
       "comments": 2,
-      "notes": "Tuesday 18:45 TSI; Görsel #1 CNBC +26.66% Breaking News; 4-lang blog live immediately, LinkedIn/X/DEV.to queued for 18:45 TSI LaunchAgent"
+      "notes": "Tuesday 18:45 TSI; Görsel #1 CNBC +26.66% Breaking News; 4-lang blog live immediately, LinkedIn/X/DEV.to queued for 18:45 TSI LaunchAgent",
+      "channels": {
+        "publishedChannels": [
+          "blog",
+          "linkedin",
+          "x",
+          "devto"
+        ],
+        "linkedin": {
+          "impressions": 6453,
+          "comments": 2
+        },
+        "devto": {
+          "views": null,
+          "reactions": 0,
+          "comments": 0
+        }
+      }
+    },
+    {
+      "date": "2026-11-27",
+      "slug": "google-gmail-mcp-ve-30-gunluk-hafiza-tuzagi",
+      "topic": "Google Gmail & Workspace MCP Tuzağı ve 30 Günlük Hafıza İmhası",
+      "platform": "all",
+      "vse": 97,
+      "publishTime": "12:15",
+      "impressions": 5371,
+      "comments": 9,
+      "notes": "Friday 12:30 TSI flagship; Görsel #1 (Google Official MCP Billing Table 2x Retina) + Kanca A; 4-lang blog + LinkedIn + X + DEV.to live",
+      "channels": {
+        "publishedChannels": [
+          "blog",
+          "linkedin",
+          "x",
+          "devto"
+        ],
+        "linkedin": {
+          "impressions": 5371,
+          "comments": 9
+        },
+        "devto": {
+          "views": null,
+          "reactions": 1,
+          "comments": 0
+        }
+      }
     },
     {
       "date": "2026-11-20",
@@ -89,9 +151,37 @@
       "platform": "all",
       "vse": 96,
       "publishTime": "12:30",
-      "impressions": 4292,
+      "impressions": 4302,
       "comments": 2,
       "notes": "Friday 12:30 TSI flagship; 4-Block Cliffhanger Hook + Polarizing Question; blog (4 langs) + LinkedIn + X + DEV.to"
+    },
+    {
+      "date": "2026-11-25",
+      "slug": "microsoft-kesinti-11-bin-teams-mesaji",
+      "topic": "Microsoft Çöktü, Mühendisleri 11 Bin Teams Mesajında Kayboldu",
+      "platform": "all",
+      "vse": 96,
+      "publishTime": "12:38",
+      "impressions": 4290,
+      "comments": 0,
+      "notes": "Wednesday 12:30 TSI window; Headline-first Hook + Downdetector #2 visual; 4-lang blog + LinkedIn + X + DEV.to",
+      "channels": {
+        "publishedChannels": [
+          "blog",
+          "linkedin",
+          "x",
+          "devto"
+        ],
+        "linkedin": {
+          "impressions": 4290,
+          "comments": 0
+        },
+        "devto": {
+          "views": null,
+          "reactions": 0,
+          "comments": 0
+        }
+      }
     },
     {
       "date": "2026-11-23",
@@ -100,9 +190,62 @@
       "platform": "all",
       "vse": 96,
       "publishTime": "14:40",
-      "impressions": 2832,
+      "impressions": 3242,
       "comments": 2,
-      "notes": "Monday Weekly Roast Day; §1.5 Earned Clickbait Hook + Pragmatic Engineer 'very much alive' visual; 4-lang blog & LinkedIn live ~14:40 TSI, X & DEV.to queued for 18:45 TSI US peak"
+      "notes": "Monday Weekly Roast Day; §1.5 Earned Clickbait Hook + Pragmatic Engineer 'very much alive' visual; 4-lang blog & LinkedIn live ~14:40 TSI, X & DEV.to queued for 18:45 TSI US peak",
+      "channels": {
+        "publishedChannels": [
+          "blog",
+          "linkedin",
+          "x",
+          "devto"
+        ],
+        "linkedin": {
+          "impressions": 3242,
+          "comments": 2
+        },
+        "devto": {
+          "views": null,
+          "reactions": 0,
+          "comments": 0
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "slug": "anthropic-kriptografi-freni-cloudflare",
+      "topic": "Anthropic 6 Hafta Fren Yaptı: Kuantum Paniği ve Cloudflare",
+      "platform": "all",
+      "contentType": "breaking-news",
+      "vse": 95,
+      "publishTime": "16:15",
+      "impressions": 3215,
+      "comments": 5,
+      "channels": {
+        "publishedChannels": [
+          "blog",
+          "devto",
+          "reddit",
+          "bluesky",
+          "linkedin",
+          "medium",
+          "hashnode"
+        ],
+        "linkedin": {
+          "impressions": 3215,
+          "comments": 0
+        },
+        "reddit": {
+          "score": 10,
+          "comments": 5
+        },
+        "devto": {
+          "views": null,
+          "reactions": 0,
+          "comments": 0
+        }
+      },
+      "notes": "Auto-backfilled by harvest_metrics_and_reply.mjs"
     },
     {
       "date": "2026-11-19",
@@ -116,15 +259,127 @@
       "notes": "Thursday flagship; blog + LinkedIn + X + DEV.to + Reddit r/artificial"
     },
     {
-      "date": "2026-11-25",
-      "slug": "microsoft-kesinti-11-bin-teams-mesaji",
-      "topic": "Microsoft Çöktü, Mühendisleri 11 Bin Teams Mesajında Kayboldu",
+      "date": "2026-11-28",
+      "slug": "openai-cisco-shirudo-ebpf-ai-ajani",
+      "topic": "OpenAI ve Cisco Canlı Linux Çekirdeğine AI Ajanı Sokuyor",
       "platform": "all",
-      "vse": 96,
-      "publishTime": "12:38",
-      "impressions": 2331,
+      "contentType": "breaking-news",
+      "vse": 91,
+      "publishTime": "14:30",
+      "impressions": 2230,
       "comments": 0,
-      "notes": "Wednesday 12:30 TSI window; Headline-first Hook + Downdetector #2 visual; 4-lang blog + LinkedIn + X + DEV.to"
+      "channels": {
+        "publishedChannels": [
+          "devto",
+          "linkedin",
+          "bluesky"
+        ],
+        "linkedin": {
+          "impressions": 2230,
+          "comments": 0
+        },
+        "devto": {
+          "views": null,
+          "reactions": 0,
+          "comments": 0
+        }
+      },
+      "notes": "Auto-backfilled by harvest_metrics_and_reply.mjs"
+    },
+    {
+      "date": "2026-11-26",
+      "slug": "openai-openworks-kobi-danismanlari",
+      "topic": "OpenAI KOBİ'lere Bot Değil, Ayda 8.000 Dolara İnsan Danışman Gönderiyor",
+      "platform": "all",
+      "contentType": "breaking-news",
+      "vse": 94,
+      "publishTime": "12:30",
+      "impressions": 2206,
+      "comments": 0,
+      "channels": {
+        "publishedChannels": [
+          "blog",
+          "x",
+          "devto"
+        ],
+        "linkedin": {
+          "impressions": 2206,
+          "comments": 0
+        },
+        "devto": {
+          "views": null,
+          "reactions": 0,
+          "comments": 0
+        }
+      },
+      "notes": "Auto-backfilled by harvest_metrics_and_reply.mjs"
+    },
+    {
+      "date": "2026-11-29",
+      "slug": "anthropic-claude-sessiz-sabotaj-overcaution",
+      "topic": "Anthropic Sessizce Opus 5'e Düşürdü: Tim Sweeney Sabotaj Dedi",
+      "platform": "all",
+      "contentType": "breaking-news",
+      "vse": 94,
+      "publishTime": "16:45",
+      "impressions": 2190,
+      "comments": 14,
+      "channels": {
+        "publishedChannels": [
+          "blog",
+          "devto",
+          "reddit",
+          "bluesky"
+        ],
+        "linkedin": {
+          "impressions": 2190,
+          "comments": 0
+        },
+        "reddit": {
+          "score": 37,
+          "comments": 14
+        },
+        "devto": {
+          "views": null,
+          "reactions": 0,
+          "comments": 0
+        }
+      },
+      "notes": "Global Engine Sunday run (LinkedIn & Medium preserved for Mon 12:30 First-Party)"
+    },
+    {
+      "date": "2026-12-09",
+      "slug": "google-nano-banana-3-katmanli-gorsel",
+      "topic": "Google Nano Banana 3: Tek Görseli 6 Şeffaf Katmana Bölen Model",
+      "platform": "all",
+      "contentType": "breaking-news",
+      "vse": 94,
+      "publishTime": "16:45",
+      "impressions": 1878,
+      "comments": 3,
+      "channels": {
+        "publishedChannels": [
+          "blog",
+          "devto",
+          "reddit",
+          "bluesky",
+          "hashnode"
+        ],
+        "linkedin": {
+          "impressions": 1878,
+          "comments": 0
+        },
+        "reddit": {
+          "score": 3,
+          "comments": 3
+        },
+        "devto": {
+          "views": null,
+          "reactions": 1,
+          "comments": 0
+        }
+      },
+      "notes": "Auto-backfilled by harvest_metrics_and_reply.mjs"
     },
     {
       "date": "2026-11-16",
@@ -138,6 +393,34 @@
       "notes": "Weekly Roast Day — queued for 18:30 LinkedIn; Blog/X/DEV.to live at 16:22"
     },
     {
+      "date": "2026-12-03",
+      "slug": "character-ai-iflas-satisi-32m-dolar",
+      "topic": "Google Kuruculara 2.7 Milyar Dolar Verdi, Kalan Şirket 32M'a Gitti",
+      "platform": "all",
+      "contentType": "breaking-news",
+      "vse": 90,
+      "publishTime": "18:00",
+      "impressions": 1319,
+      "comments": 0,
+      "channels": {
+        "publishedChannels": [
+          "blog",
+          "devto",
+          "bluesky"
+        ],
+        "linkedin": {
+          "impressions": 1319,
+          "comments": 0
+        },
+        "devto": {
+          "views": null,
+          "reactions": 0,
+          "comments": 0
+        }
+      },
+      "notes": "Auto-backfilled by harvest_metrics_and_reply.mjs"
+    },
+    {
       "date": "2026-11-18",
       "slug": "microsoft-agent-framework-pypi-trojani",
       "topic": "Microsoft agent-framework PyPI .pth Supply-Chain Trojan",
@@ -149,6 +432,34 @@
       "notes": "Wednesday flagship; blog + X + LinkedIn + DEV.to"
     },
     {
+      "date": "2026-12-02",
+      "slug": "gpt-6-2-astra-168-dolar-kurumsal-ag-zero-energy",
+      "topic": "5 Ayda Kurulan Şirket Ağını Yapay Zeka 168 Dolara Kırdı",
+      "platform": "all",
+      "contentType": "breaking-news",
+      "vse": 93,
+      "publishTime": "19:57",
+      "impressions": 750,
+      "comments": 9,
+      "channels": {
+        "publishedChannels": [
+          "blog",
+          "devto",
+          "bluesky"
+        ],
+        "linkedin": {
+          "impressions": 750,
+          "comments": 0
+        },
+        "devto": {
+          "views": null,
+          "reactions": 0,
+          "comments": 0
+        }
+      },
+      "notes": "Global Engine run with Gorsel #1 (UK AISI Figure 1); LinkedIn & Medium resting per blog.md cooldown; Hashnode skipped (API HTML + ego-browser top-level await SyntaxError)"
+    },
+    {
       "date": "2026-11-15",
       "slug": "openai-chatgpt-wallet-ve-lovable-veri-sizintisi",
       "topic": "ChatGPT Wallet & Lovable RLS Sızıntısı",
@@ -158,229 +469,30 @@
       "impressions": null,
       "comments": null,
       "notes": "Awaiting 24h metrics update"
+    },
+    {
+      "date": "2026-12-28",
+      "slug": "tarayicida-sifir-backend-solver-ve-url-state-bulmaca-mimarisi",
+      "topic": "Sıfır Backend ile Tarayıcıda 2.000 Solver Bölüm ve 16 Bayt UGC",
+      "platform": "all",
+      "contentType": "first-party",
+      "vse": 95,
+      "publishTime": "03:40",
+      "impressions": null,
+      "comments": null,
+      "channels": {
+        "publishedChannels": [
+          "blog",
+          "devto",
+          "bluesky",
+          "reddit",
+          "hashnode"
+        ]
+      },
+      "notes": "V5 Blog-First Evergreen First-Party #1 (CatFit BigInt solver + 16B ?c= UGC codec); LinkedIn optional/skipped; X paused; HN rate-limited (toonew); Medium/IH browser sessions closed before publish URL"
     }
   ],
   "radarLog": [
-    {
-      "ts": "2026-11-23T17:09:52.950Z",
-      "platform": "x",
-      "target": "@garrytan",
-      "url": "https://x.com/garrytan/status/2124905972296560973",
-      "targetAgeMinutes": 29,
-      "replyPreview": "Most founders track lagging MRR and miss leading death signals like cohort decay or CAC payback drift. Turning \"are we dying?\" into a weekly"
-    },
-    {
-      "ts": "2026-11-24T00:14:42.720Z",
-      "platform": "x",
-      "target": "@mitchellh",
-      "url": "https://x.com/mitchellh/status/2125005793883980054",
-      "targetAgeMinutes": 57,
-      "replyPreview": "Native execution and minimal dependency trees beat bloated framework glue every single time. Ship small, measure real p95 timings on constra"
-    },
-    {
-      "ts": "2026-11-24T00:15:06.239Z",
-      "platform": "devto",
-      "target": "cyclopt_dimitrisk",
-      "title": "Your agent's tool registry is an API. Stop reviewing it like config.",
-      "url": "https://dev.to/cyclopt_dimitrisk/your-agents-tool-registry-is-an-api-stop-reviewing-it-like-config-40op",
-      "replyPreview": "Solid writeup—most teams underestimate how quickly unpinned context growth and tool-call loops wreck p95 latency.\n\nTreating LLM calls as det"
-    },
-    {
-      "ts": "2026-11-24T00:15:44.739Z",
-      "platform": "linkedin_news",
-      "target": "Nvidia brings back Jensen Huang as CEO 15 dakika önce • 32.248 okuyucu",
-      "url": "https://www.linkedin.com/news/story/nvidia-brings-back-jensen-huang-as-ceo-7813940/",
-      "replyPreview": "Headline numbers always look effortless on launch day, but inference unit economics and distribution control decide who survives six quarter"
-    },
-    {
-      "ts": "2026-11-24T00:16:03.562Z",
-      "platform": "reddit_rising",
-      "target": "r/artificial",
-      "title": "Trump has parachuted his pal Huang back into Nvidia, with dollar signs in his eyes",
-      "url": "https://old.reddit.com/r/artificial/comments/1y3mtek/trump_has_parachuted_his_pal_huang_back_into/",
-      "replyPreview": "Benchmarks usually look clean until real workload entropy and memory bandwidth limits kick in under production concurrency."
-    },
-    {
-      "ts": "2026-11-24T00:47:05.656Z",
-      "platform": "x",
-      "target": "@simonw",
-      "url": "https://x.com/simonw/status/2125017693917155424",
-      "targetAgeMinutes": 42,
-      "replyPreview": "Focusing on headline benchmarks misses the real bottleneck: KV-cache bandwidth and batch scheduling under burst load. Raw FLOPs look great o"
-    },
-    {
-      "ts": "2026-11-24T00:47:26.622Z",
-      "platform": "devto",
-      "target": "jeffreyoefosa",
-      "title": "The morning our app launch broke Postgres",
-      "url": "https://dev.to/jeffreyoefosa/the-morning-our-app-launch-broke-postgres-2g08",
-      "replyPreview": "Good callout on profiling before rewriting. Swapping languages without fixing memory layout, cache locality, or unnecessary heap allocations"
-    },
-    {
-      "ts": "2026-11-24T00:48:01.727Z",
-      "platform": "linkedin_news",
-      "target": "Markets rally into overdrive on Huang's return to Nvidia 3 saat önce • 2.612 okuyucu",
-      "url": "https://www.linkedin.com/news/story/markets-rally-into-overdrive-on-huangs-return-to-nvidia-8967009/",
-      "replyPreview": "Headline numbers always look effortless on launch day, but inference unit economics and distribution control decide who survives six quarter"
-    },
-    {
-      "ts": "2026-11-24T01:18:25.013Z",
-      "platform": "x",
-      "target": "@paulg",
-      "url": "https://x.com/paulg/status/2124999626944299292",
-      "targetAgeMinutes": 145,
-      "replyPreview": "API wrappers hide tail-latency spikes until p99 traffic hits production. Owning the inference plane with direct vLLM or llama.cpp scheduling"
-    },
-    {
-      "ts": "2026-11-24T01:18:46.026Z",
-      "platform": "devto",
-      "target": "renato_silva_71eef0fc385f",
-      "title": "When Does a Rust Rewrite Actually Pay Off?",
-      "url": "https://dev.to/renato_silva_71eef0fc385f/when-does-a-rust-rewrite-actually-pay-off-mdk",
-      "replyPreview": "Zero-cost abstractions only stay zero-cost when you actually inspect the generated assembly and allocation hot paths.\n\nMechanical sympathy w"
-    },
-    {
-      "ts": "2026-11-24T01:49:47.550Z",
-      "platform": "x",
-      "target": "@OfficialLoganK",
-      "url": "https://x.com/OfficialLoganK/status/2125018427790344654",
-      "targetAgeMinutes": 102,
-      "replyPreview": "Most multi-agent frameworks add five abstraction layers on top of a `while` loop and call it cognitive architecture. Keep the state machine "
-    },
-    {
-      "ts": "2026-11-24T02:20:33.515Z",
-      "platform": "x",
-      "target": "@garrytan",
-      "url": "https://x.com/garrytan/status/2124905972296560973",
-      "targetAgeMinutes": 580,
-      "replyPreview": "Shipping agents without sandboxed execution and outbound egress allowlists is an open invitation for credential exfiltration. Treat every to"
-    },
-    {
-      "ts": "2026-11-24T02:52:35.348Z",
-      "platform": "x",
-      "target": "@bindureddy",
-      "url": "https://x.com/bindureddy/status/2125057387874890011",
-      "targetAgeMinutes": 10,
-      "replyPreview": "Most multi-agent frameworks add five abstraction layers on top of a `while` loop and call it cognitive architecture. Keep the state machine "
-    },
-    {
-      "ts": "2026-11-24T03:23:18.801Z",
-      "platform": "x",
-      "target": "@svpino",
-      "url": "https://x.com/svpino/status/2124928970533798114",
-      "targetAgeMinutes": 551,
-      "replyPreview": "Direct client-to-database shortcuts feel fast in demos until a broken authorization policy dumps an entire tenant table. Boring server bound"
-    },
-    {
-      "ts": "2026-11-24T03:54:37.309Z",
-      "platform": "x",
-      "target": "@hwchase17",
-      "url": "https://x.com/hwchase17/status/2124958660061446569",
-      "targetAgeMinutes": 464,
-      "replyPreview": "The failure mode isn't model intelligence—it's non-deterministic retry loops masking broken tool state. Without idempotent state transitions"
-    },
-    {
-      "ts": "2026-11-25T00:07:15.047Z",
-      "platform": "x",
-      "target": "@levelsio",
-      "url": "https://x.com/levelsio/status/2125312288517246983",
-      "targetAgeMinutes": 271,
-      "replyPreview": "Static bearer tokens always break at scale because possession equals authority. Ephemeral identity, hardware attestation, and short-lived sc"
-    },
-    {
-      "ts": "2026-11-25T00:07:47.745Z",
-      "platform": "devto",
-      "target": "dr_delta234",
-      "title": "I Faked My Own Drug Valuation. 17 Lines of Python Caught Me.",
-      "url": "https://dev.to/dr_delta234/i-faked-my-own-drug-valuation-17-lines-of-python-caught-me-3kph",
-      "replyPreview": "In-process verification catches naive tampering, but when the valuation engine shares memory or key custody with the integrity check, a comp"
-    },
-    {
-      "ts": "2026-11-25T00:08:38.539Z",
-      "platform": "linkedin_news",
-      "target": "Anthropic sinks below IPO price as record debut fizzles 1 saat önce • 2.027 okuyucu",
-      "url": "https://www.linkedin.com/news/story/anthropic-sinks-below-ipo-price-as-record-debut-fizzles-7817428/",
-      "replyPreview": "Dropping below $83 to $81.91 on day four reflects the tension between massive pre-training capex and inference unit economics while enterpri"
-    },
-    {
-      "ts": "2026-11-25T00:09:06.550Z",
-      "platform": "reddit_rising",
-      "target": "r/artificial",
-      "title": "Gemini Physical Agents and Embodied Reasoning lead at Google DeepMind confirms DeepMind has achieved RSI",
-      "url": "https://old.reddit.com/r/artificial/comments/1y4obgp/gemini_physical_agents_and_embodied_reasoning/",
-      "replyPreview": "RSI in practice usually chokes on verification and tooling failure modes way before raw compute runs out. Curious how they're keeping eval d"
-    },
-    {
-      "ts": "2026-11-25T00:40:21.576Z",
-      "platform": "x",
-      "target": "@swyx",
-      "url": "https://x.com/swyx/status/2125371136943022423",
-      "targetAgeMinutes": 71,
-      "replyPreview": "Models scale token generation, not problem framing or production verification. The real bottleneck is building evals and state harnesses tha"
-    },
-    {
-      "ts": "2026-11-25T00:40:56.653Z",
-      "platform": "devto",
-      "target": "cleiton_augusto_",
-      "title": "Read here, act there: one command to stop it on any MCP server",
-      "url": "https://dev.to/cleiton_augusto_/read-here-act-there-one-command-to-stop-it-on-any-mcp-server-43a6",
-      "replyPreview": "Enforcing cross-server write blocks with signed tokens shifts the cost to session-state coordination, since the proxy must either embed tain"
-    },
-    {
-      "ts": "2026-11-25T00:41:47.579Z",
-      "platform": "linkedin_news",
-      "target": "Dell notches a record quarter as AI demand keeps growing 32 dakika önce",
-      "url": "https://www.linkedin.com/news/story/dell-notches-a-record-quarter-as-ai-demand-keeps-growing-7825108/",
-      "replyPreview": "$132.3B in AI backlog against $22B in quarterly AI server revenue puts roughly six quarters of committed capacity in the queue, where delive"
-    },
-    {
-      "ts": "2026-11-25T01:12:22.368Z",
-      "platform": "x",
-      "target": "@garrytan",
-      "url": "https://x.com/garrytan/status/2125258221946630432",
-      "targetAgeMinutes": 552,
-      "replyPreview": "Hard tech flips the standard unit economics: $500k buys a prototype and NRE, not distribution. Forcing a 3-month sprint exposes physics and "
-    },
-    {
-      "ts": "2026-11-25T01:12:57.365Z",
-      "platform": "devto",
-      "target": "johnnylemonny",
-      "title": "Why Your AI Release Notes Hallucinate: The \"Why vs What\" Problem in Git History",
-      "url": "https://dev.to/necoz/why-your-ai-release-notes-hallucinate-the-why-vs-what-problem-in-git-history-5ch0",
-      "replyPreview": "Raw diffs only record line-level mutations, so prompting an LLM without linked issue graphs trades the CI latency and context-window overhea"
-    },
-    {
-      "ts": "2026-11-25T01:44:09.539Z",
-      "platform": "x",
-      "target": "@svpino",
-      "url": "https://x.com/svpino/status/2125330986867314969",
-      "targetAgeMinutes": 294,
-      "replyPreview": "228 PRs in 120 minutes just shifts the bottleneck from writing code to CI queues, merge conflicts, and human review. Volume is cheap when ve"
-    },
-    {
-      "ts": "2026-11-25T02:14:45.730Z",
-      "platform": "x",
-      "target": "@paulg",
-      "url": "https://x.com/paulg/status/2125300446978101642",
-      "targetAgeMinutes": 446,
-      "replyPreview": "Price clears on marginal willingness to pay, not intrinsic utility. When scarcity is bundled with quality, you subsidize someone else's sign"
-    },
-    {
-      "ts": "2026-11-25T02:46:14.698Z",
-      "platform": "x",
-      "target": "@simonw",
-      "url": "https://x.com/simonw/status/2125369126877286662",
-      "targetAgeMinutes": 205,
-      "replyPreview": "Model breakthroughs only count as inflection points when inference cost and tool-call reliability clear the bar for autonomous loops. Benchm"
-    },
-    {
-      "ts": "2026-11-25T03:16:53.591Z",
-      "platform": "x",
-      "target": "@bindureddy",
-      "url": "https://x.com/bindureddy/status/2125362148360519752",
-      "targetAgeMinutes": 263,
-      "replyPreview": "Superintelligence isn't the bottleneck for household robotics—actuator BOM, tactile feedback loops, and real-world manipulation data are. Mo"
-    },
     {
       "ts": "2026-11-25T03:48:10.955Z",
       "platform": "x",
@@ -553,65 +665,273 @@
       "title": "Your Karpenter Spot NodePool Probably Has a Hidden Mass-Extinction Risk — Here Is How I Tested It",
       "url": "https://dev.to/ahafarag/your-karpenter-spot-nodepool-probably-has-a-hidden-mass-extinction-risk-here-is-how-i-tested-it-2pen",
       "replyPreview": "Correlated Spot interruptions inside a tightly constrained Karpenter NodePool turn AWS's 2-minute termination notice into a synchronized evi"
+    },
+    {
+      "ts": "2026-11-27T13:52:28.779Z",
+      "platform": "x",
+      "target": "@svpino",
+      "url": "https://x.com/svpino/status/2126311813524377737",
+      "targetAgeMinutes": 5,
+      "replyPreview": "Optimizing for precision over recall makes sense when a false positive burns a real human. Short replies lack enough token entropy to classi"
+    },
+    {
+      "ts": "2026-11-27T14:24:22.397Z",
+      "platform": "x",
+      "target": "@paulg",
+      "url": "https://x.com/paulg/status/2126310099475956175",
+      "targetAgeMinutes": 44,
+      "replyPreview": "Seatbelt geometry depends on torso height, not an arbitrary age=15 threshold. Overfitting laws to edge-case outliers adds massive friction f"
+    },
+    {
+      "ts": "2026-11-27T14:56:33.289Z",
+      "platform": "linkedin_news",
+      "target": "Retail braces for rise of AI-assisted Black Friday shopping 45 dakika önce • 1.284 okuyucu",
+      "url": "https://www.linkedin.com/news/story/retail-braces-for-rise-of-ai-assisted-black-friday-shopping-7834916/",
+      "replyPreview": "When AI-assisted traffic more than doubles YoY, retail backends stop serving human browsing sessions and start absorbing headless price-comp"
+    },
+    {
+      "ts": "2026-11-27T16:00:11.966Z",
+      "platform": "x",
+      "target": "@levelsio",
+      "url": "https://x.com/levelsio/status/2126341534240874831",
+      "targetAgeMinutes": 15,
+      "replyPreview": "Free cafe access plus fast WiFi and Dubai AC is pure top-of-funnel CAC. It works until zero-margin seat-hours crowd out paying members and c"
+    },
+    {
+      "ts": "2026-11-27T17:02:50.272Z",
+      "platform": "x",
+      "target": "@rauchg",
+      "url": "https://x.com/rauchg/status/2126359827849114040",
+      "targetAgeMinutes": 5,
+      "replyPreview": "BFCM traffic is pure tail-risk for fixed origin fleets. Offloading read paths to the edge and scaling checkout compute elastically kills the"
+    },
+    {
+      "ts": "2026-11-27T22:14:11.248Z",
+      "platform": "x",
+      "target": "@OfficialLoganK",
+      "url": "https://x.com/OfficialLoganK/status/2126434025292144821",
+      "targetAgeMinutes": 21,
+      "replyPreview": "Sub-minute time-to-value only drives retention if the agent recovers from edge cases without exposing prompt plumbing. Absorbing that ambigu"
+    },
+    {
+      "ts": "2026-11-28T00:18:53.474Z",
+      "platform": "x",
+      "target": "@paulg",
+      "url": "https://x.com/paulg/status/2126462588766527593",
+      "targetAgeMinutes": 32,
+      "replyPreview": "Buying or selling enforces a clean API boundary, clear SLAs, and real unit economics. \"Partnerships\" skip the pricing signal and burn cycles"
+    },
+    {
+      "ts": "2026-11-28T00:19:25.359Z",
+      "platform": "devto",
+      "target": "cloudwerx",
+      "title": "How I built my own OS",
+      "url": "https://dev.to/cloudwerx/how-i-built-my-own-os-942",
+      "replyPreview": "Owning the entire stack from bootloader to memory allocator eliminates legacy syscall overhead and scheduler jitter, but it also strips away"
+    },
+    {
+      "ts": "2026-11-28T00:20:10.493Z",
+      "platform": "linkedin_news",
+      "target": "US dollar rallies as tech selloff fuels safe-haven demand 1 saat önce • 871 okuyucu",
+      "url": "https://www.linkedin.com/news/story/us-dollar-rallies-as-tech-selloff-fuels-safe-haven-demand-7824508/",
+      "replyPreview": "When traders price a 25 bps hike off the back of AI capex, the cost of capital jumps faster than inference revenue can compound. A 1.9% mont"
+    },
+    {
+      "ts": "2026-11-28T00:20:36.952Z",
+      "platform": "reddit_rising",
+      "target": "r/LocalLLaMA",
+      "title": "We quantized Inkling 2 Mini and compared the quants in Blender on an RTX 5090",
+      "url": "https://old.reddit.com/r/LocalLLaMA/comments/1y774rl/we_quantized_inkling_2_mini_and_compared_the/",
+      "replyPreview": "Multi-turn error recovery is a much better stress test than perplexity since Blender Python tracebacks punish tiny precision drops fast. Did"
+    },
+    {
+      "ts": "2026-11-28T00:52:48.929Z",
+      "platform": "devto",
+      "target": "abhiram_karanth",
+      "title": "mmap, fsync, and WALs: Low-Level Lessons That Make System Design Click",
+      "url": "https://dev.to/abhiram_karanth/mmap-fsync-and-wals-low-level-lessons-that-make-system-design-click-1j66",
+      "replyPreview": "mmap` buys zero-copy ergonomics at the cost of surrendering eviction and writeback timing to the OS page cache, where a silent page fault st"
+    },
+    {
+      "ts": "2026-11-28T00:53:33.870Z",
+      "platform": "linkedin_news",
+      "target": "US Air Force cloud hack disrupts key military systems 2 saat önce • 557 okuyucu",
+      "url": "https://www.linkedin.com/news/story/us-air-force-cloud-hack-disrupts-key-military-systems-7829380/",
+      "replyPreview": "Centralizing operational, personnel, and logistics workloads into a single Cloud One hub turns any upgrade window into a massive blast-radiu"
+    },
+    {
+      "ts": "2026-11-28T01:25:07.605Z",
+      "platform": "devto",
+      "target": "randalschwartz",
+      "title": "Zero Repeat Regressions: The Golden Metric & The Future of Agentic Trust",
+      "url": "https://dev.to/gde/zero-repeat-regressions-the-golden-metric-the-future-of-agentic-trust-4857",
+      "replyPreview": "Majority-vote coding masks silent invariant drift until runtime, turning Boehm's $1 : $500 : $25,000 defect curve into a compounding token a"
+    },
+    {
+      "ts": "2026-11-28T02:59:19.339Z",
+      "platform": "x",
+      "target": "@bindureddy",
+      "url": "https://x.com/bindureddy/status/2126508236366844215",
+      "targetAgeMinutes": 11,
+      "replyPreview": "Pretraining models human text distributions, not emotions. Output sabotage comes from RLHF reward misspecification or persona priors trigger"
+    },
+    {
+      "ts": "2026-11-29T00:27:56.588Z",
+      "platform": "devto",
+      "target": "ahi",
+      "title": "Our infrastructure was code. We still deployed by hand",
+      "url": "https://dev.to/ahi/our-infrastructure-was-code-we-still-deployed-by-hand-3ddm",
+      "replyPreview": "Static IaC without a reconciliation loop versions your desired state while letting live cluster drift accumulate between manual applies, tur"
+    },
+    {
+      "ts": "2026-11-29T00:28:44.454Z",
+      "platform": "linkedin_news",
+      "target": "Anthropic denies sabotage claims as Claude users sow doubt 2 saat önce • 740 okuyucu",
+      "url": "https://www.linkedin.com/news/story/anthropic-denies-sabotage-claims-as-claude-users-sow-doubt-7825180/",
+      "replyPreview": "Whether it is intentional policy or stochastic drift, giving any non-deterministic model unsupervised write access to ML pipelines without d"
+    },
+    {
+      "ts": "2026-11-29T00:29:12.935Z",
+      "platform": "reddit_rising",
+      "target": "r/LocalLLaMA",
+      "title": "Crowd-v1.5 - The collaborative & datacenter-less LLM",
+      "url": "https://old.reddit.com/r/LocalLLaMA/comments/1y7ynay/crowdv15_the_collaborative_datacenterless_llm/",
+      "replyPreview": "How are you handling gradient sync over consumer connections without staleness hurting convergence? At 658M dense plus 350M engrams, keeping"
+    },
+    {
+      "ts": "2026-11-29T01:01:28.306Z",
+      "platform": "devto",
+      "target": "axrisi",
+      "title": "Knuth's moratorium on error reports: what his page says, why repeats cost time, and what curl and the Linux kernel did",
+      "url": "https://dev.to/axrisi/knuths-moratorium-on-error-reports-what-his-page-says-why-repeats-cost-time-and-what-curl-and-2p9a",
+      "replyPreview": "Unbounded intake queues without a canonical deduplication index turn maintainer attention into an O(n) latency bottleneck, where repeat repo"
+    },
+    {
+      "ts": "2026-11-29T01:02:16.715Z",
+      "platform": "linkedin_news",
+      "target": "Nvidia's about-face and more: This week in AI 3 saat önce • 698 okuyucu",
+      "url": "https://www.linkedin.com/news/story/nvidias-about-face-and-more-this-week-in-ai-7825812/",
+      "replyPreview": "A $132.3B AI backlog against $22B in quarterly AI server revenue (+291% Y/Y) shows that enterprise demand is bottlenecked by rack-scale powe"
+    },
+    {
+      "ts": "2026-11-29T01:33:56.791Z",
+      "platform": "devto",
+      "target": "kornel_maraz_5e66a3e4e27d",
+      "title": "I turned three Raspberry Pis into an open-source music and audiobook player",
+      "url": "https://dev.to/kornel_maraz_5e66a3e4e27d/i-turned-three-raspberry-pis-into-an-open-source-music-and-audiobook-player-3126",
+      "replyPreview": "Running a Rust media daemon across three Raspberry Pis keeps memory footprint predictable under tight RAM ceilings, yet splitting playback a"
+    },
+    {
+      "ts": "2026-11-30T00:21:30.154Z",
+      "platform": "devto",
+      "target": "bcouetil",
+      "title": "📐 Diagram-as-Code: Graphviz HTML Labels to Match Existing Visuals",
+      "url": "https://dev.to/zenika/diagram-as-code-graphviz-html-labels-to-match-existing-visuals-48b4",
+      "replyPreview": "Graphviz HTML-like tables keep architecture diagrams diffable in Git without GUI drift, yet they introduce real CI failure modes when driven"
+    },
+    {
+      "ts": "2026-11-30T00:21:58.522Z",
+      "platform": "reddit_rising",
+      "target": "r/LocalLLaMA",
+      "title": "Looped Qwen3.8-27B: Retrofitting Recurrent Depth onto a Frozen Open Model",
+      "url": "https://old.reddit.com/r/LocalLLaMA/comments/1y8t2wh/looped_qwen3827b_retrofitting_recurrent_depth/",
+      "replyPreview": "Cutting thought tokens in half definitely helps total latency, though looping layers still forces extra weight reads from memory bandwidth o"
+    },
+    {
+      "ts": "2026-11-30T00:54:23.987Z",
+      "platform": "devto",
+      "target": "fgrandon",
+      "title": "Your Open-Weight Model Is Executable Code: Static & Docker-Isolated Auditing with OpenWeight Forensics",
+      "url": "https://dev.to/fgrandon/your-open-weight-model-is-executable-code-static-docker-isolated-auditing-with-openweight-29he",
+      "replyPreview": "Treating model weights as static data ignores how pickle-based checkpoints execute arbitrary opcodes during deserialization, turning a routi"
+    },
+    {
+      "ts": "2026-11-30T01:26:08.260Z",
+      "platform": "devto",
+      "target": "earlgreyhot1701d",
+      "title": "Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It's 255.",
+      "url": "https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5",
+      "replyPreview": "Formal proofs only guarantee the invariants of the abstract model you wrote, not the 8-bit wraparounds, memory-layout assumptions, or timing"
+    },
+    {
+      "ts": "2026-12-01T00:13:46.854Z",
+      "platform": "devto",
+      "target": "vahana",
+      "title": "What does exactness cost? A fixed-order dot product vs the BLAS kernel, measured on a laptop CPU",
+      "url": "https://dev.to/vahana/what-does-exactness-cost-a-fixed-order-dot-product-vs-the-blas-kernel-measured-on-a-laptop-cpu-1394",
+      "replyPreview": "Forcing a fixed reduction order strips BLAS of its SIMD lane parallelism and L1 cache tiling, turning a compute-bound matmul into a scalar l"
+    },
+    {
+      "ts": "2026-12-01T00:14:15.500Z",
+      "platform": "reddit_rising",
+      "target": "r/LocalLLaMA",
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+      "url": "https://old.reddit.com/r/LocalLLaMA/comments/1y97wv9/i_built_an_llm_where_gemini_4_wrote_the_initial/",
+      "replyPreview": "Curious how those table lookups hold up under batched inference or quantization. A 103M dense backbone is tiny in VRAM, so if the stat table"
+    },
+    {
+      "ts": "2026-12-01T00:46:01.779Z",
+      "platform": "devto",
+      "target": "gem3match",
+      "title": "I measured my denoiser with STOI instead of dB, and the first version was making audio worse",
+      "url": "https://dev.to/gem3match/i-measured-my-denoiser-with-stoi-instead-of-db-and-the-first-version-was-making-audio-worse-4np6",
+      "replyPreview": "Optimizing a denoiser for raw dB attenuation is a classic proxy-metric failure mode: aggressive spectral subtraction or tight notch filters "
+    },
+    {
+      "ts": "2026-12-01T01:18:29.289Z",
+      "platform": "devto",
+      "target": "singhamandeep007",
+      "title": "I Built a Jury for Pull Requests: What Fly.io Sprites Taught Me About \"Tests Pass\"",
+      "url": "https://dev.to/singhamandeep007/i-built-a-jury-for-pull-requests-what-flyio-sprites-taught-me-about-tests-pass-103p",
+      "replyPreview": "Green unit tests on a password-hashing diff only validate single-request correctness under zero contention, completely hiding how memory-har"
     }
   ],
   "radarState": {
-    "date": "2026-11-27",
-    "repliesCountToday": 2,
-    "repliedTweetIds": [
-      "https://x.com/swyx/status/2126106139582677088",
-      "https://x.com/bindureddy/status/2126107984665199043"
-    ],
-    "repliedTargetsToday": [
-      "swyx",
-      "bindureddy"
-    ],
+    "date": "2026-12-01",
+    "repliesCountToday": 0,
+    "repliedTweetIds": [],
+    "repliedTargetsToday": [],
     "devtoCommentsCountToday": 3,
     "commentedArticleUrls": [
-      "https://dev.to/jeremiafourie/offline-first-isnt-a-feature-its-an-architecture-598d",
-      "https://dev.to/aws-builders/stop-ai-agents-acting-on-bluffs-a-strands-decider-2b-tool-gate-test-5004",
-      "https://dev.to/ahafarag/your-karpenter-spot-nodepool-probably-has-a-hidden-mass-extinction-risk-here-is-how-i-tested-it-2pen"
+      "https://dev.to/vahana/what-does-exactness-cost-a-fixed-order-dot-product-vs-the-blas-kernel-measured-on-a-laptop-cpu-1394",
+      "https://dev.to/gem3match/i-measured-my-denoiser-with-stoi-instead-of-db-and-the-first-version-was-making-audio-worse-4np6",
+      "https://dev.to/singhamandeep007/i-built-a-jury-for-pull-requests-what-flyio-sprites-taught-me-about-tests-pass-103p"
     ],
-    "liNewsCommentsCountToday": 1,
-    "commentedStorylineUrls": [
-      "https://www.linkedin.com/news/story/nvidia-halts-shipments-to-key-southeast-asian-countries-7825836/"
-    ],
+    "liNewsCommentsCountToday": 0,
+    "commentedStorylineUrls": [],
     "redditRisingCountToday": 1,
     "commentedRedditPostIds": [
-      "t3_1y6cuab"
+      "t3_1y97wv9"
     ],
-    "usedReplyVariantIds": [
-      "ag_1",
-      "ag_3"
-    ],
-    "lastActionTimestamp": 1795744748946,
     "usedDevToVariantIds": [
       "dt_ai_2",
       "dt_gen_1",
-      "dt_ai_1",
-      "dt_sec_1"
-    ]
+      "dt_ai_1"
+    ],
+    "lastActionTimestamp": 1796087909285
   },
   "latestPublish": {
-    "id": "post-2026-11-27-google-gmail-mcp-ve-30-gunluk-hafiza-tuzagi",
-    "title": "Gmail Açık, Hafıza Yasak: Google'ın AI Ajanlarına Kurduğu MCP Tuzağı",
-    "scheduledDate": "2026-11-27",
-    "scheduledWindow": "12:30",
+    "id": "post-2026-12-28-tarayicida-sifir-backend-solver-ve-url-state-bulmaca-mimarisi",
+    "title": "Sıfır Backend ile Tarayıcıda 2.000 Solver Bölüm ve 16 Bayt UGC",
+    "scheduledDate": "2026-12-28",
+    "scheduledWindow": "evergreen",
     "status": "published",
-    "publishedAt": "2026-11-27T09:15:06.909Z",
-    "blogSlug": "google-gmail-mcp-ve-30-gunluk-hafiza-tuzagi",
+    "publishedAt": "2026-12-28T00:37:08.573Z",
+    "blogSlug": "tarayicida-sifir-backend-solver-ve-url-state-bulmaca-mimarisi",
     "publishedUrls": {
-      "blog": "https://kursat.itibar.app/blog/google-gmail-mcp-ve-30-gunluk-hafiza-tuzagi",
-      "linkedin": "https://www.linkedin.com/in/k%C3%BCr%C5%9Faty%C4%B1lmaz/recent-activity/all/",
-      "x": "https://x.com/DevKursat/status/2126243223219691686",
-      "devto": "https://dev.to/kursatyz/google-forces-ai-agents-onto-gmail-mcp-then-wipes-their-30-day-memory-4jc8"
+      "blog": "https://kursat.itibar.app/blog/tarayicida-sifir-backend-solver-ve-url-state-bulmaca-mimarisi",
+      "devto": "https://dev.to/kursatyz/zero-backend-ugc-and-bigint-pruning-in-a-2000-level-browser-solver-lde",
+      "bluesky": "https://bsky.app/profile/kursatyz.bsky.social/post/3n5ovjtpjfy2p",
+      "reddit": "https://old.reddit.com/r/gamedev/comments/1yv7pb4/how_i_packed_custom_puzzle_ugc_into_16_bytes_of/?",
+      "hashnode": "https://kursatyz.hashnode.dev/zero-backend-ugc-and-bigint-pruning-in-a-2-000-level-browser-solver",
+      "hackernews": "https://news.ycombinator.com/x?fnid=ByiUiNugFAIBuv90Vj6hs4&fnop=toonew"
     },
     "localizedSyndication": {
-      "enUrl": "https://kursat.itibar.app/blog/google-gmail-mcp-ve-30-gunluk-hafiza-tuzagi?lang=en",
-      "deUrl": "https://kursat.itibar.app/blog/google-gmail-mcp-ve-30-gunluk-hafiza-tuzagi?lang=de",
-      "esUrl": "https://kursat.itibar.app/blog/google-gmail-mcp-ve-30-gunluk-hafiza-tuzagi?lang=es",
-      "deSocial": "Gmail-MCP-Falle: Google löscht KI-Agenten alle 30 Tage das Gedächtnis\n\nAuf der Bühne klang alles nach offener Standardisierung: Google hat acht offizielle **Google-Workspace-MCP-Server** allgemein verfügbar gemacht. Doch ein Blick in das verbindliche **Workspace AI Tools Addend...\n\nhttps://kursat.itibar.app/blog/google-gmail-mcp-ve-30-gunluk-hafiza-tuzagi?lang=de",
-      "esSocial": "La trampa MCP de Google: Gmail sin memoria de 30 días para agentes IA\n\nEn el escenario parecía una victoria para los estándares abiertos: Google lanzó en disponibilidad general ocho servidores oficiales **Model Context Protocol (`MCP`)** para **Google Workspace**. Pero al leer...\n\nhttps://kursat.itibar.app/blog/google-gmail-mcp-ve-30-gunluk-hafiza-tuzagi?lang=es"
+      "enUrl": "https://kursat.itibar.app/blog/tarayicida-sifir-backend-solver-ve-url-state-bulmaca-mimarisi?lang=en",
+      "deUrl": "https://kursat.itibar.app/blog/tarayicida-sifir-backend-solver-ve-url-state-bulmaca-mimarisi?lang=de",
+      "esUrl": "https://kursat.itibar.app/blog/tarayicida-sifir-backend-solver-ve-url-state-bulmaca-mimarisi?lang=es",
+      "deSocial": "2.000 Solver-Level und 16-Byte-UGC ohne Backend im Browser\n\nWer ein Browser- und Android-Puzzlespiel mit 2.000 Leveln samt Level-Editor baut, landet fast automatisch bei Auth-Diensten, Postgres-Tabellen, Moderationsqueues und laufenden API-Kosten. Beim Bau von Room...\n\nhttps://kursat.itibar.app/blog/tarayicida-sifir-backend-solver-ve-url-state-bulmaca-mimarisi?lang=de",
+      "esSocial": "2.000 niveles con solver y UGC de 16 bytes sin backend web\n\nLanzar un juego de puzles en navegador y Android con 2.000 niveles y editor propio suele arrastrar al equipo hacia autenticación, tablas en Postgres, colas de moderación y facturas mensuales de API. Al...\n\nhttps://kursat.itibar.app/blog/tarayicida-sifir-backend-solver-ve-url-state-bulmaca-mimarisi?lang=es"
     }
   },
   "queue": [
@@ -961,6 +1281,196 @@
         "esUrl": "https://kursat.itibar.app/blog/google-gmail-mcp-ve-30-gunluk-hafiza-tuzagi?lang=es",
         "deSocial": "Gmail-MCP-Falle: Google löscht KI-Agenten alle 30 Tage das Gedächtnis\n\nAuf der Bühne klang alles nach offener Standardisierung: Google hat acht offizielle **Google-Workspace-MCP-Server** allgemein verfügbar gemacht. Doch ein Blick in das verbindliche **Workspace AI Tools Addend...\n\nhttps://kursat.itibar.app/blog/google-gmail-mcp-ve-30-gunluk-hafiza-tuzagi?lang=de",
         "esSocial": "La trampa MCP de Google: Gmail sin memoria de 30 días para agentes IA\n\nEn el escenario parecía una victoria para los estándares abiertos: Google lanzó en disponibilidad general ocho servidores oficiales **Model Context Protocol (`MCP`)** para **Google Workspace**. Pero al leer...\n\nhttps://kursat.itibar.app/blog/google-gmail-mcp-ve-30-gunluk-hafiza-tuzagi?lang=es"
+      }
+    },
+    {
+      "id": "post-2026-11-28-openai-cisco-shirudo-ebpf-ai-ajani",
+      "title": "OpenAI ve Cisco Canlı Linux Çekirdeğine AI Ajanı Sokuyor",
+      "scheduledDate": "2026-11-28",
+      "scheduledWindow": "14:30",
+      "status": "published",
+      "publishedAt": "2026-11-28T14:47:45.163Z",
+      "blogSlug": "openai-cisco-shirudo-ebpf-ai-ajani",
+      "publishedUrls": {
+        "devto": "https://dev.to/kursatyz/openai-and-cisco-put-ai-agents-inside-the-linux-kernel-1hea",
+        "linkedin": "https://www.linkedin.com/in/k%C3%BCr%C5%9Faty%C4%B1lmaz/recent-activity/all/",
+        "bluesky": "https://bsky.app/profile/kursatyz.bsky.social/post/3n3ez54zttq25"
+      },
+      "localizedSyndication": null
+    },
+    {
+      "id": "post-2026-11-29-anthropic-claude-sessiz-sabotaj-overcaution",
+      "title": "Anthropic Sessizce Opus 5'e Düşürdü: Tim Sweeney Sabotaj Dedi",
+      "scheduledDate": "2026-11-29",
+      "scheduledWindow": "16:45",
+      "status": "published",
+      "publishedAt": "2026-11-29T12:53:47.369Z",
+      "blogSlug": "anthropic-claude-sessiz-sabotaj-overcaution",
+      "publishedUrls": {
+        "blog": "https://kursat.itibar.app/blog/anthropic-claude-sessiz-sabotaj-overcaution",
+        "devto": "https://dev.to/kursatyz/anthropic-routes-claude-down-to-opus-5-sweeney-calls-sabotage-2b8d",
+        "reddit": "https://old.reddit.com/r/artificial/comments/1y8e0gk/anthropic_admits_trainingstage_rd_limits_and_opus/?",
+        "bluesky": "https://bsky.app/profile/kursatyz.bsky.social/post/3n3hb6f657z2g"
+      },
+      "localizedSyndication": {
+        "enUrl": "https://kursat.itibar.app/blog/anthropic-claude-sessiz-sabotaj-overcaution?lang=en",
+        "deUrl": "https://kursat.itibar.app/blog/anthropic-claude-sessiz-sabotaj-overcaution?lang=de",
+        "esUrl": "https://kursat.itibar.app/blog/anthropic-claude-sessiz-sabotaj-overcaution?lang=es",
+        "deSocial": "Anthropic drosselt Claude auf Opus 5—Sweeney nennt es Sabotage\n\nSie zahlen für ein Firmen-Abo, arbeiten täglich ein bis zwei Stunden an reiner Mathematik und werden plötzlich ausgesperrt, weil ein Filter Ihnen Modelldiebstahl vorwirft. Genau das erlebte Epic-Games-CEO **...\n\nhttps://kursat.itibar.app/blog/anthropic-claude-sessiz-sabotaj-overcaution?lang=de",
+        "esSocial": "Anthropic degrada Claude a Opus 5 y Sweeney lo llama sabotaje\n\nPagas una cuenta corporativa de IA, trabajas una o dos horas al día en matemáticas puras y el sistema te corta el acceso acusándote de entrenar un modelo rival. Eso fue exactamente lo que sufrió el CEO de Ep...\n\nhttps://kursat.itibar.app/blog/anthropic-claude-sessiz-sabotaj-overcaution?lang=es"
+      }
+    },
+    {
+      "id": "post-2026-12-01-anthropic-kriptografi-freni-cloudflare",
+      "title": "Anthropic 6 Hafta Fren Yaptı: Kuantum Paniği ve Cloudflare",
+      "scheduledDate": "2026-12-01",
+      "scheduledWindow": "16:15",
+      "status": "published",
+      "publishedAt": "2026-12-01T13:19:38.042Z",
+      "blogSlug": "anthropic-kriptografi-freni-cloudflare",
+      "publishedUrls": {
+        "blog": "https://kursat.itibar.app/blog/anthropic-kriptografi-freni-cloudflare",
+        "devto": "https://dev.to/kursatyz/anthropic-pauses-training-6-weeks-over-a-galactic-quantum-attack-28ab",
+        "reddit": "https://old.reddit.com/r/artificial/comments/1ya33p8/cloudflare_and_cirg_assess_anthropics_lattice/?",
+        "bluesky": "https://bsky.app/profile/kursatyz.bsky.social/post/3n3mdjwrfg42f",
+        "linkedin": "https://www.linkedin.com/in/k%C3%BCr%C5%9Faty%C4%B1lmaz/recent-activity/all/",
+        "medium": "https://medium.com/@ykursat054/anthropic-pauses-training-6-weeks-over-a-galactic-quantum-attack-00a9a0e97181",
+        "hashnode": "https://kursatyz.hashnode.dev/anthropic-pauses-training-6-weeks-over-a-galactic-quantum-attack"
+      },
+      "localizedSyndication": {
+        "enUrl": "https://kursat.itibar.app/blog/anthropic-kriptografi-freni-cloudflare?lang=en",
+        "deUrl": "https://kursat.itibar.app/blog/anthropic-kriptografi-freni-cloudflare?lang=de",
+        "esUrl": "https://kursat.itibar.app/blog/anthropic-kriptografi-freni-cloudflare?lang=es",
+        "deSocial": "Anthropic bremst 6 Wochen: Quanten-Panik und Cloudflare-Check\n\nAnthropic kombinierte innerhalb von 24 Stunden zwei Meldungen: Vier Mathematik-Papiere samt Lean-Formalisierung über einen neuen Quantenansatz gegen Gitterkryptografie und Dario Amodeis Ankündigung, das...\n\nhttps://kursat.itibar.app/blog/anthropic-kriptografi-freni-cloudflare?lang=de",
+        "esSocial": "Anthropic frena 6 semanas: pánico cuántico y respuesta de Cloudflare\n\nAnthropic encadenó dos anuncios en menos de 24 horas: cuatro artículos matemáticos formalizados en Lean sobre un algoritmo cuántico contra criptografía de retículos y la decisión de Dario Amodei de retrasar...\n\nhttps://kursat.itibar.app/blog/anthropic-kriptografi-freni-cloudflare?lang=es"
+      }
+    },
+    {
+      "id": "post-2026-12-02-gpt-6-2-astra-168-dolar-kurumsal-ag-zero-energy",
+      "title": "5 Ayda Kurulan Şirket Ağını Yapay Zeka 168 Dolara Kırdı",
+      "scheduledDate": "2026-12-02",
+      "scheduledWindow": "18:45",
+      "status": "published",
+      "publishedAt": "2026-12-02T16:57:51.295Z",
+      "blogSlug": "gpt-6-2-astra-168-dolar-kurumsal-ag-zero-energy",
+      "publishedUrls": {
+        "blog": "https://kursat.itibar.app/blog/gpt-6-2-astra-168-dolar-kurumsal-ag-zero-energy",
+        "devto": "https://dev.to/kursatyz/gpt-62-astra-broke-a-5-month-uk-cyber-range-for-168-579k",
+        "bluesky": "https://bsky.app/profile/kursatyz.bsky.social/post/3n3pa7l5yzl2t"
+      },
+      "localizedSyndication": {
+        "enUrl": "https://kursat.itibar.app/blog/gpt-6-2-astra-168-dolar-kurumsal-ag-zero-energy?lang=en",
+        "deUrl": "https://kursat.itibar.app/blog/gpt-6-2-astra-168-dolar-kurumsal-ag-zero-energy?lang=de",
+        "esUrl": "https://kursat.itibar.app/blog/gpt-6-2-astra-168-dolar-kurumsal-ag-zero-energy?lang=es",
+        "deSocial": "KI knackt 5 Monate gebautes britisches Firmennetz für 168 Dollar\n\nGestern sorgten theoretische Quantenpapiere für Panik um die Verschlüsselung im Netz. Heute legten britische Sicherheitsbehörden die Rechnung für die sofortige reale Gefahr auf den Tisch. Das britische AI...\n\nhttps://kursat.itibar.app/blog/gpt-6-2-astra-168-dolar-kurumsal-ag-zero-energy?lang=de",
+        "esSocial": "Una IA rompe por 168 dólares una red blindada en 5 meses\n\nAyer el debate en redes giró en torno a un pánico cuántico teórico sobre el cifrado de internet. Hoy las agencias de ciberseguridad del Reino Unido pusieron cifra real a la amenaza inmediata. El Instituto...\n\nhttps://kursat.itibar.app/blog/gpt-6-2-astra-168-dolar-kurumsal-ag-zero-energy?lang=es"
+      }
+    },
+    {
+      "id": "post-2026-12-03-character-ai-iflas-satisi-32m-dolar",
+      "title": "Google Kuruculara 2.7 Milyar Dolar Verdi, Kalan Şirket 32M'a Gitti",
+      "scheduledDate": "2026-12-03",
+      "scheduledWindow": "18:00",
+      "status": "published",
+      "publishedAt": "2026-12-03T15:17:51.334Z",
+      "blogSlug": "character-ai-iflas-satisi-32m-dolar",
+      "publishedUrls": {
+        "blog": "https://kursat.itibar.app/blog/character-ai-iflas-satisi-32m-dolar",
+        "devto": "https://dev.to/kursatyz/google-paid-27b-for-the-founders-characterai-sold-for-32m-1hkk",
+        "bluesky": "https://bsky.app/profile/kursatyz.bsky.social/post/3n3rl3ogpvt2a"
+      },
+      "localizedSyndication": {
+        "enUrl": "https://kursat.itibar.app/blog/character-ai-iflas-satisi-32m-dolar?lang=en",
+        "deUrl": "https://kursat.itibar.app/blog/character-ai-iflas-satisi-32m-dolar?lang=de",
+        "esUrl": "https://kursat.itibar.app/blog/character-ai-iflas-satisi-32m-dolar?lang=es",
+        "deSocial": "Google zahlte 2,7 Mrd. für die Gründer. Character.AI ging für 32 Mio. weg\n\nGoogle zahlte im August 2024 rund 2,7 Milliarden Dollar, um die Character.AI-Gründer Noam Shazeer und Daniel De Freitas über einen nicht-exklusiven Lizenz- und Talentdeal zurück zu DeepMind zu holen...\n\nhttps://kursat.itibar.app/blog/character-ai-iflas-satisi-32m-dolar?lang=de",
+        "esSocial": "Google pagó 2.700M por los fundadores. Character.AI se vendió por 32M\n\nGoogle pagó 2.700 millones de dólares en agosto de 2024 para llevar de vuelta a DeepMind a los fundadores de Character.AI, Noam Shazeer y Daniel De Freitas, mediante un acuerdo no exclusivo de licencia y...\n\nhttps://kursat.itibar.app/blog/character-ai-iflas-satisi-32m-dolar?lang=es"
+      }
+    },
+    {
+      "id": "post-2026-12-04-character-ai-iflas-satisi-32m-dolar-li",
+      "title": "Google Kuruculara 2.7 Milyar Dolar Verdi, Kalan Şirket 32M'a Gitti",
+      "scheduledDate": "2026-12-04",
+      "scheduledWindow": "12:30",
+      "status": "published",
+      "publishedAt": "2026-12-04T09:30:50.673Z",
+      "blogSlug": "character-ai-iflas-satisi-32m-dolar",
+      "publishedUrls": {
+        "blog": "https://kursat.itibar.app/blog/character-ai-iflas-satisi-32m-dolar",
+        "linkedin": "https://www.linkedin.com/in/k%C3%BCr%C5%9Faty%C4%B1lmaz/recent-activity/all/"
+      },
+      "localizedSyndication": {
+        "enUrl": "https://kursat.itibar.app/blog/character-ai-iflas-satisi-32m-dolar?lang=en",
+        "deUrl": "https://kursat.itibar.app/blog/character-ai-iflas-satisi-32m-dolar?lang=de",
+        "esUrl": "https://kursat.itibar.app/blog/character-ai-iflas-satisi-32m-dolar?lang=es",
+        "deSocial": "Google zahlte 2,7 Mrd. für die Gründer. Character.AI ging für 32 Mio. weg\n\nGoogle zahlte im August 2024 rund 2,7 Milliarden Dollar, um die Character.AI-Gründer Noam Shazeer und Daniel De Freitas über einen nicht-exklusiven Lizenz- und Talentdeal zurück zu DeepMind zu holen...\n\nhttps://kursat.itibar.app/blog/character-ai-iflas-satisi-32m-dolar?lang=de",
+        "esSocial": "Google pagó 2.700M por los fundadores. Character.AI se vendió por 32M\n\nGoogle pagó 2.700 millones de dólares en agosto de 2024 para llevar de vuelta a DeepMind a los fundadores de Character.AI, Noam Shazeer y Daniel De Freitas, mediante un acuerdo no exclusivo de licencia y...\n\nhttps://kursat.itibar.app/blog/character-ai-iflas-satisi-32m-dolar?lang=es"
+      }
+    },
+    {
+      "id": "post-2026-12-09-google-nano-banana-3-katmanli-gorsel",
+      "title": "Google Nano Banana 3: Tek Görseli 6 Şeffaf Katmana Bölen Model",
+      "scheduledDate": "2026-12-09",
+      "scheduledWindow": "16:45",
+      "status": "published",
+      "publishedAt": "2026-12-09T12:40:10.491Z",
+      "blogSlug": "google-nano-banana-3-katmanli-gorsel",
+      "publishedUrls": {
+        "blog": "https://kursat.itibar.app/blog/google-nano-banana-3-katmanli-gorsel",
+        "devto": "https://dev.to/kursatyz/google-nano-banana-3-splits-flat-images-into-6-live-layers-58fg",
+        "reddit": "https://old.reddit.com/r/artificial/comments/1ygp3kj/google_nano_banana_3_decomposes_images_into_36/?",
+        "bluesky": "https://bsky.app/profile/kursatyz.bsky.social/post/3n4af3anddn2d",
+        "hashnode": "https://kursatyz.hashnode.dev/google-nano-banana-3-splits-flat-images-into-6-live-layers"
+      },
+      "localizedSyndication": {
+        "enUrl": "https://kursat.itibar.app/blog/google-nano-banana-3-katmanli-gorsel?lang=en",
+        "deUrl": "https://kursat.itibar.app/blog/google-nano-banana-3-katmanli-gorsel?lang=de",
+        "esUrl": "https://kursat.itibar.app/blog/google-nano-banana-3-katmanli-gorsel?lang=es",
+        "deSocial": "Google Nano Banana 3 zerlegt Bilder in 6 transparente Ebenen\n\nJedes Team in der Bildproduktion kennt dieses Problem: Die Komposition passt, nur eine kleine Beschriftung in der Ecke muss geändert werden, und am Ende generiert man das gesamte Motiv fünfzehn Mal neu...\n\nhttps://kursat.itibar.app/blog/google-nano-banana-3-katmanli-gorsel?lang=de",
+        "esSocial": "Google Nano Banana 3 divide una imagen en 6 capas transparentes\n\nCualquier equipo que trabaje con generación de imágenes conoce la misma frustración: el encuadre funciona, solo falta corregir una palabra en una esquina y terminas regenerando la escena completa quince...\n\nhttps://kursat.itibar.app/blog/google-nano-banana-3-katmanli-gorsel?lang=es"
+      }
+    },
+    {
+      "id": "post-2026-12-09-google-nano-banana-3-katmanli-gorsel-li",
+      "title": "Google Nano Banana 3: Tek Görseli 6 Şeffaf Katmana Bölen Model",
+      "scheduledDate": "2026-12-09",
+      "scheduledWindow": "18:30",
+      "status": "published",
+      "publishedAt": "2026-12-09T15:45:57.017Z",
+      "blogSlug": "google-nano-banana-3-katmanli-gorsel",
+      "publishedUrls": {
+        "blog": "https://kursat.itibar.app/blog/google-nano-banana-3-katmanli-gorsel",
+        "linkedin": "https://www.linkedin.com/in/k%C3%BCr%C5%9Faty%C4%B1lmaz/recent-activity/all/"
+      },
+      "localizedSyndication": {
+        "enUrl": "https://kursat.itibar.app/blog/google-nano-banana-3-katmanli-gorsel?lang=en",
+        "deUrl": "https://kursat.itibar.app/blog/google-nano-banana-3-katmanli-gorsel?lang=de",
+        "esUrl": "https://kursat.itibar.app/blog/google-nano-banana-3-katmanli-gorsel?lang=es",
+        "deSocial": "Google Nano Banana 3 zerlegt Bilder in 6 transparente Ebenen\n\nJedes Team in der Bildproduktion kennt dieses Problem: Die Komposition passt, nur eine kleine Beschriftung in der Ecke muss geändert werden, und am Ende generiert man das gesamte Motiv fünfzehn Mal neu...\n\nhttps://kursat.itibar.app/blog/google-nano-banana-3-katmanli-gorsel?lang=de",
+        "esSocial": "Google Nano Banana 3 divide una imagen en 6 capas transparentes\n\nCualquier equipo que trabaje con generación de imágenes conoce la misma frustración: el encuadre funciona, solo falta corregir una palabra en una esquina y terminas regenerando la escena completa quince...\n\nhttps://kursat.itibar.app/blog/google-nano-banana-3-katmanli-gorsel?lang=es"
+      }
+    },
+    {
+      "id": "post-2026-12-28-tarayicida-sifir-backend-solver-ve-url-state-bulmaca-mimarisi",
+      "title": "Sıfır Backend ile Tarayıcıda 2.000 Solver Bölüm ve 16 Bayt UGC",
+      "scheduledDate": "2026-12-28",
+      "scheduledWindow": "evergreen",
+      "status": "published",
+      "publishedAt": "2026-12-28T00:37:08.573Z",
+      "blogSlug": "tarayicida-sifir-backend-solver-ve-url-state-bulmaca-mimarisi",
+      "publishedUrls": {
+        "blog": "https://kursat.itibar.app/blog/tarayicida-sifir-backend-solver-ve-url-state-bulmaca-mimarisi",
+        "devto": "https://dev.to/kursatyz/zero-backend-ugc-and-bigint-pruning-in-a-2000-level-browser-solver-lde",
+        "bluesky": "https://bsky.app/profile/kursatyz.bsky.social/post/3n5ovjtpjfy2p",
+        "reddit": "https://old.reddit.com/r/gamedev/comments/1yv7pb4/how_i_packed_custom_puzzle_ugc_into_16_bytes_of/",
+        "hashnode": "https://kursatyz.hashnode.dev/zero-backend-ugc-and-bigint-pruning-in-a-2-000-level-browser-solver"
+      },
+      "localizedSyndication": {
+        "enUrl": "https://kursat.itibar.app/blog/tarayicida-sifir-backend-solver-ve-url-state-bulmaca-mimarisi?lang=en",
+        "deUrl": "https://kursat.itibar.app/blog/tarayicida-sifir-backend-solver-ve-url-state-bulmaca-mimarisi?lang=de",
+        "esUrl": "https://kursat.itibar.app/blog/tarayicida-sifir-backend-solver-ve-url-state-bulmaca-mimarisi?lang=es",
+        "deSocial": "2.000 Solver-Level und 16-Byte-UGC ohne Backend im Browser\n\nWer ein Browser- und Android-Puzzlespiel mit 2.000 Leveln samt Level-Editor baut, landet fast automatisch bei Auth-Diensten, Postgres-Tabellen, Moderationsqueues und laufenden API-Kosten. Beim Bau von Room...\n\nhttps://kursat.itibar.app/blog/tarayicida-sifir-backend-solver-ve-url-state-bulmaca-mimarisi?lang=de",
+        "esSocial": "2.000 niveles con solver y UGC de 16 bytes sin backend web\n\nLanzar un juego de puzles en navegador y Android con 2.000 niveles y editor propio suele arrastrar al equipo hacia autenticación, tablas en Postgres, colas de moderación y facturas mensuales de API. Al...\n\nhttps://kursat.itibar.app/blog/tarayicida-sifir-backend-solver-ve-url-state-bulmaca-mimarisi?lang=es"
       }
     }
   ]
