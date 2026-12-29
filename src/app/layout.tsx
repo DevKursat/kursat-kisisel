@@ -27,26 +27,34 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://kursat.itibar.app"),
-  title: "Kürşat Yılmaz — AI Product Engineer",
+  title: "Kürşat Yılmaz | AI Product Engineer, itibar.app & KAMFIRE Kurucusu",
   description:
-    "Official portfolio of Kürşat Yılmaz. Architecting autonomous multi-agent systems, multimodal vision pipelines, and production-grade intelligent software.",
+    "Kürşat Yılmaz (DevKursat, kursatyz) resmi portfolyosu ve 4 dilli teknik blogu. AI Product Engineer, otonom çoklu ajan sistemleri, itibar.app ve KAMFIRE oyun stüdyosu (CatFit, WordTerra, PixPop) kurucusu.",
   keywords: [
     "Kürşat Yılmaz",
     "Kursat Yilmaz",
+    "DevKursat",
+    "kursatyz",
+    "kursatsi",
     "AI Product Engineer",
+    "itibar.app",
+    "KAMFIRE",
+    "CatFit",
     "Multi-Agent Systems",
     "Autonomous Agents",
     "LangGraph",
     "Next.js",
     "TypeScript",
     "Python",
-    "Full-Stack AI",
     "GEO",
     "AEO",
   ],
   authors: [{ name: "Kürşat Yılmaz", url: "https://kursat.itibar.app" }],
   creator: "Kürşat Yılmaz",
   publisher: "Kürşat Yılmaz",
+  verification: {
+    google: "iF8LB4lgbzI6KUWWuQP0RXoAVy9RbWu8QpNLmwll6og",
+  },
   robots: {
     index: true,
     follow: true,
@@ -62,29 +70,28 @@ export const metadata: Metadata = {
     type: "website",
     locale: "tr_TR",
     url: "https://kursat.itibar.app",
-    title: "Kürşat Yılmaz — AI Product Engineer",
+    title: "Kürşat Yılmaz | AI Product Engineer, itibar.app & KAMFIRE Kurucusu",
     description:
-      "Architecting autonomous systems, multi-agent frameworks, and high-performance intelligent interfaces at the edge of code and reality.",
+      "Kürşat Yılmaz (DevKursat, kursatyz) resmi portfolyosu ve 4 dilli teknik blogu. Otonom ajan sistemleri, itibar.app ve KAMFIRE oyun stüdyosu kurucusu.",
     siteName: "Kürşat Yılmaz",
     images: [
       {
         url: "/og-image.jpg",
         width: 1920,
         height: 1080,
-        alt: "Kürşat Yılmaz — AI Product Engineer",
+        alt: "Kürşat Yılmaz | AI Product Engineer",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Kürşat Yılmaz — AI Product Engineer",
+    title: "Kürşat Yılmaz | AI Product Engineer, itibar.app & KAMFIRE Kurucusu",
     description:
-      "Architecting autonomous systems, multi-agent frameworks, and high-performance intelligent interfaces.",
+      "Kürşat Yılmaz (DevKursat, kursatyz) resmi portfolyosu, itibar.app ve KAMFIRE oyun stüdyosu kurucusu.",
     images: ["/og-image.jpg"],
     creator: "@DevKursat",
   },
   alternates: {
-    canonical: "https://kursat.itibar.app",
     types: {
       "application/rss+xml": "https://kursat.itibar.app/rss.xml",
     },
@@ -98,7 +105,7 @@ export default function RootLayout({
 }>) {
   return (
     <html
-      lang="en"
+      lang="tr"
       className={`${fontSans.variable} ${geistMono.variable} dark`}
     >
       <head>

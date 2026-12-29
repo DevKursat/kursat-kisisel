@@ -1,5 +1,5 @@
 export default function JsonLd() {
-  const graphSchema = {
+  const identityGraph = {
     "@context": "https://schema.org",
     "@graph": [
       {
@@ -7,11 +7,20 @@ export default function JsonLd() {
         "@id": "https://kursat.itibar.app/#person",
         name: "Kürşat Yılmaz",
         alternateName: ["Kursat Yilmaz", "DevKursat", "kursatsi", "kursatyz"],
-        jobTitle: "AI Product Engineer",
+        jobTitle: "AI Product Engineer & Founder",
+        email: "mailto:kursat@itibar.app",
+        address: {
+          "@type": "PostalAddress",
+          addressLocality: "Sakarya",
+          addressCountry: "TR",
+        },
         description:
-          "Kürşat Yılmaz is an AI Product Engineer specializing in autonomous multi-agent systems, multimodal intelligence pipelines, low-latency UI engineering, and production LLM orchestration.",
+          "Kürşat Yılmaz (DevKursat, kursatyz), Sakarya merkezli AI Product Engineer ve girişimcidir. Otonom çoklu ajan sistemleri, yerel LLM altyapıları, itibar.app dijital itibar platformu ve KAMFIRE oyun stüdyosu (CatFit, WordTerra, PixPop) kurucusudur. English: AI Product Engineer specializing in multi-agent systems, low-latency UI engineering, and production LLM orchestration.",
         url: "https://kursat.itibar.app",
         image: "https://kursat.itibar.app/images/links-kisisel.jpg",
+        worksFor: {
+          "@id": "https://www.itibar.app/#organization",
+        },
         sameAs: [
           "https://github.com/DevKursat",
           "https://www.linkedin.com/in/k%C3%BCr%C5%9Faty%C4%B1lmaz/",
@@ -34,7 +43,11 @@ export default function JsonLd() {
           "https://x.com/kursatsi",
           "https://www.facebook.com/kursatsi",
           "https://itibar.app",
+          "https://www.itibar.app",
+          "https://www.itibar.app/hakkimizda",
+          "https://www.itibar.app/oyunlar",
           "https://kamfire.itibar.app",
+          "https://kursatyilmaz.itch.io/catfit",
           "https://play.google.com/store/apps/details?id=app.catfit.puzzle",
         ],
         knowsAbout: [
@@ -47,7 +60,7 @@ export default function JsonLd() {
           "Python, FastAPI & LangGraph",
           "Generative Engine Optimization (GEO)",
           "Answer Engine Optimization (AEO)",
-          "Mobile & Web Game Development (KAMFIRE, CatFit)",
+          "Mobile & Web Game Development (KAMFIRE, CatFit, WordTerra, PixPop)",
         ],
         alumniOf: {
           "@type": "EducationalOrganization",
@@ -57,17 +70,59 @@ export default function JsonLd() {
       {
         "@type": "WebSite",
         "@id": "https://kursat.itibar.app/#website",
-        name: "Kürşat Yılmaz — AI Product Engineer Portfolio",
+        name: "Kürşat Yılmaz",
         url: "https://kursat.itibar.app",
         inLanguage: ["tr", "en", "de", "es"],
         description:
-          "Official portfolio and engineering notes of Kürşat Yılmaz, AI Product Engineer.",
+          "Kürşat Yılmaz (DevKursat, kursatyz) resmi portfolyosu ve 4 dilli mühendislik blogu.",
         author: {
           "@id": "https://kursat.itibar.app/#person",
         },
         publisher: {
           "@id": "https://kursat.itibar.app/#person",
         },
+        potentialAction: {
+          "@type": "SearchAction",
+          target: "https://kursat.itibar.app/blog?q={search_term_string}",
+          "query-input": "required name=search_term_string",
+        },
+      },
+    ],
+  };
+
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(identityGraph) }}
+    />
+  );
+}
+
+export function HomeEntityJsonLd() {
+  const homeGraph = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ProfilePage",
+        "@id": "https://kursat.itibar.app/#profilepage",
+        url: "https://kursat.itibar.app",
+        name: "Kürşat Yılmaz | AI Product Engineer, itibar.app & KAMFIRE Kurucusu",
+        inLanguage: ["tr", "en"],
+        mainEntity: {
+          "@id": "https://kursat.itibar.app/#person",
+        },
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://www.itibar.app/#organization",
+        name: "itibar",
+        url: "https://www.itibar.app",
+        email: "destek@itibar.app",
+        founder: {
+          "@id": "https://kursat.itibar.app/#person",
+        },
+        description:
+          "Klinikler, işletmeler ve mobil uygulamalar için dijital itibar savunması, 48 saatte mobil web sprinti ve AI arama görünürlüğü (GEO) platformu.",
       },
       {
         "@type": "Organization",
@@ -78,7 +133,20 @@ export default function JsonLd() {
           "@id": "https://kursat.itibar.app/#person",
         },
         description:
-          "Independent mobile and web casual puzzle game studio behind CatFit, WordTerra, and PixPop.",
+          "WordTerra, PixPop ve CatFit 3D oyunlarını geliştiren bağımsız mobil ve web bulmaca oyun stüdyosu.",
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://www.itibar.app/#software",
+        name: "itibar",
+        applicationCategory: "BusinessApplication",
+        operatingSystem: "Web",
+        url: "https://www.itibar.app",
+        author: {
+          "@id": "https://kursat.itibar.app/#person",
+        },
+        description:
+          "Google Haritalar ve App Store haksız yorum analizi, mobil hız sprinti ve LLM görünürlük (GEO) platformu.",
       },
       {
         "@type": ["VideoGame", "MobileApplication"],
@@ -87,8 +155,8 @@ export default function JsonLd() {
         alternateName: "CatFit 3D",
         applicationCategory: "GameApplication",
         genre: ["Puzzle", "Casual"],
-        operatingSystem: "Android",
-        url: "https://play.google.com/store/apps/details?id=app.catfit.puzzle",
+        operatingSystem: "Android, Web Browser",
+        url: "https://kamfire.itibar.app/catfit/",
         downloadUrl:
           "https://play.google.com/store/apps/details?id=app.catfit.puzzle",
         image: "https://kursat.itibar.app/images/catfit-icon.png",
@@ -106,17 +174,34 @@ export default function JsonLd() {
         },
       },
       {
-        "@type": "SoftwareApplication",
-        "@id": "https://itibar.app/#software",
-        name: "İtibar",
-        applicationCategory: "BusinessApplication",
-        operatingSystem: "Web",
-        url: "https://itibar.app",
+        "@type": "VideoGame",
+        "@id": "https://kursat.itibar.app/#wordterra",
+        name: "WordTerra",
+        applicationCategory: "GameApplication",
+        genre: ["Word", "Puzzle"],
+        operatingSystem: "Web Browser",
+        url: "https://kamfire.itibar.app/wordterra/",
         author: {
           "@id": "https://kursat.itibar.app/#person",
         },
-        description:
-          "AI-powered digital reputation intelligence and LLM brand visibility monitoring platform.",
+        publisher: {
+          "@id": "https://kamfire.itibar.app/#organization",
+        },
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://kursat.itibar.app/#pixpop",
+        name: "PixPop",
+        applicationCategory: "GameApplication",
+        genre: ["Puzzle", "Coloring"],
+        operatingSystem: "Web Browser",
+        url: "https://kamfire.itibar.app/pixpop/",
+        author: {
+          "@id": "https://kursat.itibar.app/#person",
+        },
+        publisher: {
+          "@id": "https://kamfire.itibar.app/#organization",
+        },
       },
       {
         "@type": "FAQPage",
@@ -124,50 +209,50 @@ export default function JsonLd() {
         mainEntity: [
           {
             "@type": "Question",
+            name: "Kürşat Yılmaz kimdir?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Kürşat Yılmaz (DevKursat, kursatyz), Sakarya merkezli bir AI Product Engineer ve yazılım girişimcisidir. Otonom çoklu ajan sistemleri, yerel LLM altyapıları, itibar.app dijital itibar savunma platformu ve KAMFIRE web/mobil oyun stüdyosunun (CatFit, WordTerra, PixPop) kurucusudur.",
+            },
+          },
+          {
+            "@type": "Question",
             name: "Who is Kürşat Yılmaz?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "Kürşat Yılmaz is an AI Product Engineer who builds autonomous agent swarms, multimodal vision pipelines, and high-performance intelligent web products.",
+              text: "Kürşat Yılmaz is an AI Product Engineer based in Sakarya, Türkiye, building autonomous multi-agent systems, sovereign LLM infrastructure, the itibar.app reputation intelligence platform, and the KAMFIRE casual puzzle game studio.",
             },
           },
           {
             "@type": "Question",
-            name: "What technologies does Kürşat Yılmaz use?",
+            name: "Kürşat Yılmaz hangi ürünleri ve oyunları geliştirdi?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "Kürşat specializes in Next.js, TypeScript, Python, FastAPI, LangGraph, WebGPU, WebRTC, Docker, and Firecracker microVM sandboxes for deterministic AI systems.",
+              text: "Başlıca ürünleri itibar.app (dijital itibar savunması, 48 saat Web Sprint ve AI GEO platformu), kursat.itibar.app/tools (ücretsiz LLM GPU/VRAM ve ajan güvenilirlik hesaplayıcıları) ve KAMFIRE oyun stüdyosu altında WordTerra, PixPop ile CatFit 3D (Google Play ve web) oyunlarıdır.",
             },
           },
           {
             "@type": "Question",
-            name: "Where can I find Kürşat Yılmaz's code and articles?",
+            name: "Kürşat Yılmaz hangi teknolojilerde uzmanlaşmıştır?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "His active projects and 100+ experimental repositories are available on GitHub, alongside engineering essays syndicated across his portfolio, LinkedIn, X, and Dev.to.",
+              text: "Next.js, React, TypeScript, Python, FastAPI, LangGraph, vLLM, Docker, WebGL, Three.js, WebRTC, WebSockets ve Generative Engine Optimization (GEO / AEO) mimarilerinde uzmanlaşmıştır.",
             },
           },
           {
             "@type": "Question",
-            name: "Where can I download the CatFit 3D cat puzzle game?",
+            name: "Kürşat Yılmaz'ın resmi web sitesi, GitHub ve sosyal medya hesapları nelerdir?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "CatFit (CatFit 3D), built by Kürşat Yılmaz under KAMFIRE Games, is free to download on Android via Google Play at https://play.google.com/store/apps/details?id=app.catfit.puzzle.",
+              text: "Resmi portfolyosu https://kursat.itibar.app, doğrulanmış bağlantılar merkezi https://kursat.itibar.app/links, GitHub hesabı https://github.com/DevKursat, LinkedIn profili Kürşat Yılmaz, teknik yazıları DEV.to/Hashnode/Medium (@kursatyz) ve animasyon/mizah kanalları YouTube, TikTok, Instagram ve X'te @kursatsi olarak yayınlanır.",
             },
           },
           {
             "@type": "Question",
-            name: "Kürşat Yılmaz'ın resmi bağlantıları ve @kursatsi hesapları nelerdir?",
+            name: "Kürşat Yılmaz ile nasıl iletişime geçilir?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "Tüm doğrulanmış hesaplara https://kursat.itibar.app/links adresinden ulaşılabilir. Animasyon ve mizah kanalları YouTube, TikTok, Instagram, X ve Facebook'ta @kursatsi kullanıcı adıyla; yazılım ve açık kaynak projeleri ise GitHub'da DevKursat adıyla yayınlanır.",
-            },
-          },
-          {
-            "@type": "Question",
-            name: "What products has Kürşat Yılmaz built?",
-            acceptedAnswer: {
-              "@type": "Answer",
-              text: "His flagship products include İtibar (https://itibar.app), an AI digital reputation and LLM brand visibility platform; KAMFIRE (https://kamfire.itibar.app), an independent casual game studio; and CatFit (https://play.google.com/store/apps/details?id=app.catfit.puzzle), a free 3D cat puzzle game on Google Play.",
+              text: "Doğrudan kursat@itibar.app e-posta adresi üzerinden, https://kursat.itibar.app/sponsor sayfasından veya LinkedIn ve GitHub profilleri aracılığıyla iletişim kurulabilir.",
             },
           },
         ],
@@ -178,7 +263,7 @@ export default function JsonLd() {
   return (
     <script
       type="application/ld+json"
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(graphSchema) }}
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(homeGraph) }}
     />
   );
 }
