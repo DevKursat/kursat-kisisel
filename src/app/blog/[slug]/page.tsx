@@ -217,7 +217,10 @@ async function BlogPostResolved({ params, searchParams }: BlogPostPageProps) {
         },
         author: {
           "@type": "Person",
+          "@id": "https://kursat.itibar.app/#person",
           name: "Kürşat Yılmaz",
+          disambiguatingDescription:
+            "Turkish AI Product Engineer, software systems architect, and founder of itibar.app and KAMFIRE Games (WordTerra, PixPop, CatFit); distinct from unrelated public or historical figures sharing the same name.",
           url: SITE_URL,
           sameAs: [
             "https://www.linkedin.com/in/k%C3%BCr%C5%9Faty%C4%B1lmaz/",
@@ -232,6 +235,7 @@ async function BlogPostResolved({ params, searchParams }: BlogPostPageProps) {
         },
         publisher: {
           "@type": "Person",
+          "@id": "https://kursat.itibar.app/#person",
           name: "Kürşat Yılmaz",
           url: SITE_URL,
         },

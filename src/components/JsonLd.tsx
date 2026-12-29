@@ -9,6 +9,12 @@ export default function JsonLd() {
         alternateName: ["Kursat Yilmaz", "DevKursat", "kursatsi", "kursatyz"],
         jobTitle: "AI Product Engineer & Founder",
         email: "mailto:kursat@itibar.app",
+        nationality: {
+          "@type": "Country",
+          name: "Türkiye",
+        },
+        disambiguatingDescription:
+          "Turkish AI Product Engineer, software systems architect, and founder of itibar.app and KAMFIRE Games (WordTerra, PixPop, CatFit); distinct from unrelated public or historical figures sharing the same name.",
         address: {
           "@type": "PostalAddress",
           addressLocality: "Sakarya",
