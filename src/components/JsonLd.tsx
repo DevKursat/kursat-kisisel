@@ -55,6 +55,10 @@ export default function JsonLd() {
           "https://kamfire.itibar.app",
           "https://kursatyilmaz.itch.io/catfit",
           "https://play.google.com/store/apps/details?id=app.catfit.puzzle",
+          "https://www.crunchbase.com/person/k%C3%BCr%C5%9Fat-y%C4%B1lmaz",
+          "https://www.producthunt.com/@lusid_app",
+          "https://gravatar.com/lusidhelp",
+          "https://musicbrainz.org/artist/5baeb021-b63a-43e2-9d99-dff91390fe85",
         ],
         knowsAbout: [
           "AI Product Engineering",
@@ -124,6 +128,10 @@ export function HomeEntityJsonLd() {
         name: "itibar",
         url: "https://www.itibar.app",
         email: "destek@itibar.app",
+        sameAs: [
+          "https://www.crunchbase.com/organization/itibar-app",
+          "https://www.producthunt.com/products/itibar",
+        ],
         founder: {
           "@id": "https://kursat.itibar.app/#person",
         },
